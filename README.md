@@ -1,209 +1,269 @@
 <div align="center">
 
-# ⚖️ Indian Central Acts Unified Corpus (`v2.3.1`)
-### 917 Central Acts (1838–2026) · 40,679 Sections · 47,988 Lossless ML Chunks · 2,629 Criminal Mappings
+# ⚖️ Indian Legal: Central Acts Corpus
+### 917 Indian Central Acts (1838–2026) · 40,679 Sections · 47,988 Smaller Reading Chunks · 2,629 Old-to-New Criminal Law Mappings
 
 <p align="center">
-  <b>A unified, audited, machine-readable corpus of Indian Central legislation — combining 142 India Code / Gazette statutes + 1 public web consolidation (2026 ed., incl. Constitution 2026, BNS/BNSS/BSA, DPDP 2023, Labour Codes, Income-tax Act 2025) with 774 Central Acts derived from Sakshi Parashar's Zenodo 5088102 dataset, verified against four official Legislative Department status registries, and packaged with lossless sub-section chunking for Legal NLP, RAG, and reranker training.</b>
+  <b>A free, clean, easy-to-use collection of 917 Indian Central Acts (1838–2026) in JSON and JSONL format — covering criminal, constitutional, civil, contract, property, corporate, banking, finance, taxation, labour, cyber, data privacy, telecom, intellectual property, environment, health, family, transport, and public welfare laws.</b>
 </p>
 
 ![Acts](https://img.shields.io/badge/Central%20Acts-917%20(1838%E2%80%932026)-1E3A8A.svg?style=for-the-badge)
 ![Sections](https://img.shields.io/badge/Sections-40%2C679-0369A1.svg?style=for-the-badge)
-![ML Chunks](https://img.shields.io/badge/ML%20Chunks-47%2C988%20(Lossless)-0F766E.svg?style=for-the-badge)
+![Chunks](https://img.shields.io/badge/Smaller%20Chunks-47%2C988-0F766E.svg?style=for-the-badge)
 ![Mappings](https://img.shields.io/badge/Criminal%20Mappings-2%2C629-7C3AED.svg?style=for-the-badge)
-![Version](https://img.shields.io/badge/Release-v2.3.1%20(Frozen)-16A34A.svg?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-v2.3.2-16A34A.svg?style=for-the-badge)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-F59E0B.svg?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 
+[![My Zenodo DOI](https://img.shields.io/badge/My%20Zenodo%20DOI-10.5281%2Fzenodo.25677267-0A66C2.svg?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25677267)
+[![Source: India Code](https://img.shields.io/badge/Source-India%20Code%20%7C%20Gazette%20of%20India-059669.svg?style=flat-square)](https://www.indiacode.nic.in/)
+[![Derived From: Zenodo 5088102](https://img.shields.io/badge/Derived%20From-Zenodo%205088102%20(CC%20BY%204.0)-0284C7.svg?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.5088102)
 ![Footnotes](https://img.shields.io/badge/Footnotes-8%2C623%20(726%20Acts)-475569.svg?style=flat-square)
 ![Schedules](https://img.shields.io/badge/Schedules-769%20(374%20Acts)-475569.svg?style=flat-square)
 ![Format](https://img.shields.io/badge/Format-JSON%20%2F%20JSONL-EA580C.svg?style=flat-square&logo=json&logoColor=white)
-[![Source: India Code](https://img.shields.io/badge/Source-India%20Code%20%7C%20Gazette%20of%20India-059669.svg?style=flat-square)](https://www.indiacode.nic.in/)
-[![Upstream: Zenodo 5088102](https://img.shields.io/badge/Derived%20From-Zenodo%205088102%20(CC%20BY%204.0)-0284C7.svg?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.5088102)
-
-[![HF JSON](https://img.shields.io/badge/🤗%20Hugging%20Face-150%20Acts%20JSON-FFD21E.svg?style=for-the-badge)](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json)
-[![HF PDF](https://img.shields.io/badge/🤗%20Hugging%20Face-PDF%20Corpus-FFD21E.svg?style=for-the-badge)](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf)
-[![Kaggle JSON](https://img.shields.io/badge/Kaggle-JSON%20Corpus-20BEFF.svg?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-json)
-[![Kaggle PDF](https://img.shields.io/badge/Kaggle-PDF%20Corpus-20BEFF.svg?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-pdf)
-[![Internet Archive](https://img.shields.io/badge/Internet%20Archive-JSON%20Mirror-262626.svg?style=for-the-badge&logo=internetarchive&logoColor=white)](https://archive.org/details/indian-legal-knowledge-base-json)
-[![MCP Space](https://img.shields.io/badge/Live%20Space-Indian%20Legal%20MCP-DC2626.svg?style=for-the-badge)](https://huggingface.co/spaces/GSMS-B/indian-legal-mcp)
 
 </div>
 
 ---
 
-> ### ⚠️ Known Limits (Read First — Engineering Transparency)
-> - **Mixed Temporal Freshness:** `142` India Code Modern Acts (`12,226` sections / `15,389` chunks) reflect up to **2026**. All `774` Zenodo-derived Acts = `28,268` sections (`69.5%`) / `32,394` chunks — comprising `773` pure **~2020** Acts (`27,384` sections / **`67.3%`** / `30,587` chunks) plus `1961-43` (`884` sections / `2.2%` / `1,807` chunks **`2019-hybrid`**). `1872-1` Evidence Act is **`pre-repeal`** (`185` sections / `205` chunks). Always filter or badge using `text_as_of` in `data/sections_chunked.jsonl`.
-> - **Scope:** Central bare Acts only (`917` Acts). `80` listed Central Acts are absent (`9` spent, `1` repealed, `70` active/other). Subordinate legislation (Rules, Regulations, Circulars, Notifications) and State Acts are not included.
-> - **Supplementary Material Location:** All **`8,623` footnotes** (across `726` Acts) and **`769` schedules** (across `374` Acts) live inside `data/acts/*.json` — *not* flattened into `data/sections.jsonl`.
-> - **ML Split Rule:** Always split train / val / test **by `act_id`** (not randomly by section/chunk), because `958` cross-Act boilerplate paragraphs repeat identically across statutes.
-> - **Not Legal Advice:** Built for research, NLP/ML, RAG, and developer tooling. Verify operative provisions against the certified Gazette of India.
+## 📖 What Is This Dataset?
+
+Indian laws are normally published as long PDF documents that are hard for computers, search tools, and AI apps to read. This dataset brings **917 Indian Central Acts** (from 1838 to 2026) together into one clean, organized set of JSON and JSONL files.
+
+You can use it for:
+- **Legal search and AI apps (RAG / chatbots)** — find the exact section of an Act quickly.
+- **Training or fine-tuning AI models** — search models, rerankers, summarizers, and legal Q&A models.
+- **Research and analysis** — compare old laws and new laws (like IPC vs BNS), check which laws are still active, and browse Acts from 1838 to 2026.
 
 ---
 
-## 🔗 Companion Ecosystem & Cross-References
+## 📊 What's Inside?
 
-| Resource | Platform Links | What It Contains |
-|---|---|---|
-| **Indian Legal Knowledge Base (JSON, 150 Acts)** | [🤗 Hugging Face](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json) · [📊 Kaggle](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-json) · [🐙 GitHub](https://github.com/GSMS-B/indian-legal-knowledge-base-json) · [🗄️ Internet Archive](https://archive.org/details/indian-legal-knowledge-base-json) | Core 150 modern & criminal statutes (`sections.json`, `v3.2.0`) |
-| **Indian Legal Knowledge Base (Source PDFs)** | [🤗 Hugging Face](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf) · [📊 Kaggle](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-pdf) · [🐙 GitHub](https://github.com/GSMS-B/indian-legal-knowledge-base-pdf) | Original India Code, Gazette of India & source PDFs |
-| **Zenodo Archive (150-Act JSON v3.2.0)** | [Latest — 10.5281/zenodo.25677267](https://doi.org/10.5281/zenodo.25677267) · [v3.2.0 — 10.5281/zenodo.25705182](https://doi.org/10.5281/zenodo.25705182) · [v3.1.0 — 10.5281/zenodo.25677268](https://doi.org/10.5281/zenodo.25677268) | Archival DOI snapshots |
-| **Live Indian Legal MCP Server** | [⚡ HF Space](https://huggingface.co/spaces/GSMS-B/indian-legal-mcp) | Queryable Model Context Protocol server for AI agents |
-| **Upstream Annotated Central Acts (2021)** | [🏛️ Zenodo 5088102](https://doi.org/10.5281/zenodo.5088102) · [Concept DOI 5088101](https://doi.org/10.5281/zenodo.5088101) | Original 858 Central Acts (1838–2020) by **Sakshi Parashar** (CC BY 4.0) |
+| File / Folder | What It Contains | Count | Size |
+|---|---|---:|---:|
+| `data/acts/` | One full JSON file per Act (also holds footnotes & schedules) | **917 files** | 67.1 MB |
+| `data/acts.jsonl` | One short summary line per Act (name, year, legal status, source) | **917 rows** | 0.81 MB |
+| `data/sections.jsonl` | Every section of every Act in one simple table | **40,679 rows** | 54.2 MB |
+| `data/sections_chunked.jsonl` | A separate copy where very long sections are cut into smaller readable pieces for AI tools | **47,988 rows** | 66.4 MB |
+| `data/mappings.jsonl` | Old-to-new criminal law section links (`IPC ↔ BNS`, `CrPC ↔ BNSS`, `IEA ↔ BSA`) | **2,629 rows** | 2.1 MB |
+| `reports/` | Summary report, stats CSV, and automated check results | **5 files** | — |
+| `scripts/` | Python scripts to rebuild chunks or re-run checks | **2 files** | — |
 
----
+### What Do "Footnotes" and "Schedules" Mean Here?
+- **Footnotes (`8,623` entries inside `726` Acts):** The small notes printed at the bottom of India Code pages (for example, showing when a word was changed or added by an Amendment Act). *Where to find them:* inside each Act's individual JSON file in `data/acts/`, not in `data/sections.jsonl` (so the main table stays simple).
+- **Schedules (`769` entries inside `374` Acts):** The extra lists, tables, or forms attached at the end of many Acts (for example, lists of items, fee tables, or standard forms). *Where to find them:* also inside each Act's individual JSON file in `data/acts/`, not in `data/sections.jsonl`.
 
-## 📊 Corpus at a Glance (`v2.3.1`)
+### Legal Status of the 917 Acts
 
-| Metric | Verified Count |
-|---|---:|
-| **Unique Central Acts (`data/acts/` & `data/acts.jsonl`)** | **917** *(spanning 1838–2026)* |
-| **Total Sections (`data/sections.jsonl`)** | **40,679** *(`42.11M` chars / ~`10.5M` tokens)* |
-| **Lossless ML Chunks (`data/sections_chunked.jsonl`)** | **47,988** *(`4,274` long sections split; `max=2,398` chars; `0` char loss)* |
-| **Bidirectional Criminal Mappings (`data/mappings.jsonl`)** | **2,629** *(`BNS↔IPC`, `BNSS↔CrPC`, `BSA↔IEA`)* |
-| **Footnotes (`data/acts/*.json`)** | **8,623** *(across `726` Acts)* |
-| **Schedules (`data/acts/*.json`)** | **769** *(across `374` Acts)* |
-| **Duplicate `(act_id, section_number)` / Count / Status Mismatches** | **0 / 0 / 0** |
-| **Section Length Profile (non-empty)** | median **`620`** chars · p95 **`3,187`** chars · max **`126,656`** chars (`1961-43` s.10 → `75` chunks) |
-
-### Legal Status Breakdown (`917` Acts — 7-Value Enum)
-
-| Status | Acts | Notes |
+| Status | Number of Acts | Plain Meaning |
 |---|---:|---|
-| `in_force` | **775** | Active statutes (incl. 5 Delhi Laws Acts flagged *Spent* on official lists — see `validation_report.json`) |
-| `replaced` | **69** | Superseded by a successor enactment (e.g., IPC/CrPC/IEA, Income-tax Act 1961) |
-| `repealed` | **37** | Repealed without direct successor (incl. `1905-4`, `1978-11` moved from `replaced` in `v2.3`) |
-| `partly_repealed` | **25** | Amendment/repeal Acts with partial ongoing/repealed provisions |
-| `unverified` | **7** | Insufficient primary evidence to assign definitively |
-| `struck_down` | **3** | `1983-39` (IMDT Act), `2005-49` (NTT Act), `2014-40` (NJAC Act) — with SC citations |
-| `constitutional` | **1** | `CONSTITUTION-1950` (Constitution of India, 2026 edition) |
-
-### Source & Freshness Breakdown
-
-| `text_source` | Acts | Sections | Chunks | `text_as_of` |
-|---|---:|---:|---:|---|
-| `India Code` | **142** | **12,226** | **15,389** | `2026` |
-| `Public web consolidation` (`1872-1` IEA) | **1** | **185** | **205** | `pre-repeal` |
-| `Zenodo 5088102` (incl. `1961-43` hybrid backfill) | **774** | **28,268** | **32,394** | `2020` (`30,587` chunks) · `2019-hybrid` (`1,807` chunks for `1961-43`) |
+| `in_force` | **775** | Currently active law |
+| `replaced` | **69** | Replaced by a newer Act (for example, IPC → BNS, Income-tax Act 1961 → 2025) |
+| `repealed` | **44** | Cancelled / removed by Parliament (with no direct replacement Act; includes 7 historical amending Acts verified in v2.3.2) |
+| `partly_repealed` | **25** | Amendment Acts where only some parts were later cancelled |
+| `struck_down` | **3** | Cancelled by the Supreme Court of India (`IMDT Act 1983`, `NTT Act 2005`, `NJAC Act 2014`) |
+| `constitutional` | **1** | The Constitution of India (2026 edition) |
 
 ---
 
-## 📁 Repository Structure
+## 📁 Folder Structure
 
 ```text
 .
-├── README.md                        # Dataset documentation & quick-start guide
-├── LICENSE                          # Creative Commons Attribution 4.0 International (CC BY 4.0)
-├── .gitattributes                   # Git LFS rules for large JSONLs and images
-├── .gitignore                       # Excludes scratch/cache/temp files
-├── .zenodo.json                     # Archival metadata & DOI relations for Zenodo
+├── README.md                        # This guide
+├── LICENSE                          # CC BY 4.0 license
+├── .gitattributes                   # Git LFS rules for large files
+├── .gitignore                       # Ignores cache/temp files
+├── .zenodo.json                     # Metadata for Zenodo archive
 ├── data/
-│   ├── acts/                        # 917 standalone Act JSONs (67.1 MB; includes footnotes & schedules)
-│   ├── acts.jsonl                   # 917 Act-level metadata rows (0.81 MB)
-│   ├── sections.jsonl               # 40,679 flat whole-section rows (54.2 MB, Git LFS)
-│   ├── sections_chunked.jsonl       # 47,988 lossless sub-section ML chunks (66.4 MB, Git LFS)
-│   └── mappings.jsonl               # 2,629 bidirectional criminal concordance mappings (2.1 MB)
+│   ├── acts/                        # 917 individual Act JSON files (includes footnotes & schedules)
+│   ├── acts.jsonl                   # One summary row per Act (917 rows)
+│   ├── sections.jsonl               # One row per section (40,679 rows, Git LFS)
+│   ├── sections_chunked.jsonl       # Smaller pieces for AI tools (47,988 rows, Git LFS)
+│   └── mappings.jsonl               # Criminal law old-to-new links (2,629 rows)
 ├── reports/
-│   ├── BUILD_REPORT.md              # Full release notes, v1.1 -> v2.3.1 patch log & known limits
-│   ├── validation_report.json       # Machine-readable metrics, counts & upstream caveats
-│   ├── field_statistics.csv         # Per-field fill rates across all 917 Acts
-│   ├── audit_ledger.jsonl           # 917-row deterministic 6-gate audit ledger
+│   ├── BUILD_REPORT.md              # Full build notes & version history
+│   ├── validation_report.json       # Machine-readable summary stats
+│   ├── field_statistics.csv         # How often each field is filled
+│   ├── audit_ledger.jsonl           # Automated check result per Act
 │   └── audit_defects.csv            # Remaining flagged items (52 rows)
 └── scripts/
-    ├── build_sections_chunked.py    # Read-only chunker (pass --input data/sections.jsonl --acts data/acts.jsonl --output data/sections_chunked.jsonl)
-    └── verify_corpus_deep.py        # 6-gate verifier (expects original annotatedCentralActs/ layout alongside it)
+    ├── build_sections_chunked.py    # Pass --input data/sections.jsonl --acts data/acts.jsonl --output data/sections_chunked.jsonl
+    └── verify_corpus_deep.py        # Automated checker (expects original source layout)
 ```
 
 ---
 
-## 🧬 Data Schema
+## 🧬 Data Schema (With Real Examples)
 
-### 1. Per-Act JSON (`data/acts/*.json`) — 14 Uniform Keys
-`act_id`, `act_name`, `year`, `act_number`, `enactment_date`, `act_definition`, `status`, `repealed_by`, `replaced_by`, `text_source`, `source_file`, `total_sections`, `sections`, `supplementary_material`
+### 1. `data/sections.jsonl` — One Section per Line (Example: BNS Section 103, Murder)
+```json
+{
+  "act_id": "2023-45",
+  "act_name": "Bharatiya Nyaya Sanhita, 2023",
+  "year": 2023,
+  "status": "in_force",
+  "section_number": "103",
+  "section_title": "Punishment for murder",
+  "chapter_number": "VI",
+  "chapter_title": "OF OFFENCES AFFECTING THE HUMAN BODY",
+  "text": "(1) Whoever commits murder shall be punished with death or\nimprisonment for life, and shall also be liable to fine.\n(2) When a group of five or more persons acting in concert commits murder on the ground of race,\ncaste or community, sex, place of birth, language, personal belief or any other similar ground each\nmember of such group shall be punished with death or with imprisonment for life, and shall also be liable\nto fine."
+}
+```
 
-- Each element of `sections`: `section_number`, `section_title`, `chapter_number`, `chapter_title`, `text`.
-- `supplementary_material`: `footnotes`, `schedules`, `annexures`, `appendices`, `forms` (all 5 keys present on 100% of Acts; `{}` if empty).
+### 2. `data/sections_chunked.jsonl` — Same Section, Split Into Smaller Pieces for AI Tools
+Normal sections (like BNS 103) stay as one piece (`is_chunked: false`). Very long sections are cut into smaller pieces under ~2,000 characters so AI tools don't cut them off. It also adds three extra helper fields:
+- `text_source` — where this text came from (`India Code`, `Zenodo 5088102`, or `Public web consolidation`).
+- `text_as_of` — how recent the text is (`2026`, `2020`, `2019-hybrid`, or `pre-repeal`).
+- `section_status` — marks individual sections that are `omitted` or `repealed` even when the Act itself is still active.
 
-### 2. Flat Sections (`data/sections.jsonl`) — 9 Keys
-`act_id`, `act_name`, `year`, `status`, `section_number`, `section_title`, `chapter_number`, `chapter_title`, `text`
+```json
+{
+  "chunk_id": "2023-45::s103::c0",
+  "parent_section_id": "2023-45::s103",
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "is_chunked": false,
+  "act_id": "2023-45",
+  "act_name": "Bharatiya Nyaya Sanhita, 2023",
+  "year": 2023,
+  "status": "in_force",
+  "section_status": "in_force",
+  "text_source": "India Code",
+  "text_as_of": "2026",
+  "section_number": "103",
+  "section_title": "Punishment for murder",
+  "chapter_number": "VI",
+  "chapter_title": "OF OFFENCES AFFECTING THE HUMAN BODY",
+  "text": "(1) Whoever commits murder shall be punished with death or\nimprisonment for life, and shall also be liable to fine.\n(2) When a group of five or more persons acting in concert commits murder on the ground of race,\ncaste or community, sex, place of birth, language, personal belief or any other similar ground each\nmember of such group shall be punished with death or with imprisonment for life, and shall also be liable\nto fine."
+}
+```
 
-### 3. ML-Ready Sub-Section Chunks (`data/sections_chunked.jsonl`) — 17 Keys
-Adds deterministic chunking + **3 purely additive ML fields** without modifying raw `text`:
-- `chunk_id` (e.g., `1961-43::s10::c0`), `parent_section_id` (`1961-43::s10`), `chunk_index`, `total_chunks`, `is_chunked`
-- `text_source` (`India Code` | `Zenodo 5088102` | `Public web consolidation`)
-- `text_as_of` (`2026` | `2020` | `2019-hybrid` | `pre-repeal`)
-- `section_status` (`omitted`: `832`, `repealed`: `1,657`, `in_force`: `38,111`, `replaced`: `6,596`, `constitutional`: `550`, `partly_repealed`: `118`, `struck_down`: `78`, `unverified`: `46`)
+### 3. `data/acts/*.json` — Full File for Each Act
+Contains the exact same Act details (`act_id`, `act_name`, `year`, `act_number`, `enactment_date`, `act_definition`, `status`, `repealed_by`, `replaced_by`, `text_source`, `source_file`, `total_sections`), its list of `sections`, plus `supplementary_material` containing `footnotes`, `schedules`, `annexures`, `appendices`, and `forms`.
 
-### 4. Bidirectional Criminal Mappings (`data/mappings.jsonl`) — 7 Keys
-`direction` (`bns_to_ipc`: 544 · `ipc_to_bns`: 569 · `bnss_to_crpc`: 583 · `crpc_to_bnss`: 557 · `bsa_to_iea`: 186 · `iea_to_bsa`: 190), `id`, `lookup_key`, `status`, `mapping_statement`, `source`, `target`
+### 4. `data/mappings.jsonl` — Old-to-New Criminal Law Links (Example: IPC 302 → BNS 103)
+Covers all 6 directions: `bns_to_ipc` (544), `ipc_to_bns` (569), `bnss_to_crpc` (583), `crpc_to_bnss` (557), `bsa_to_iea` (186), and `iea_to_bsa` (190).
+```json
+{
+  "direction": "ipc_to_bns",
+  "id": "IPC-302",
+  "lookup_key": "302",
+  "status": "Change",
+  "mapping_statement": "Indian Penal Code, 1860 Section 302 'Punishment for murder' corresponds to Bharatiya Nyaya Sanhita, 2023 Section 103 'Punishment for murder' under CHAPTER VI OF OFFENCES AFFECTING THE HUMAN BODY with amendments (Change).",
+  "source": {
+    "act": "Indian Penal Code, 1860",
+    "section": "302",
+    "sub_section": null,
+    "title": "Punishment for murder",
+    "chapter": "CHAPTER XVI OF OFFENCES AFFECTING THE HUMAN BODY"
+  },
+  "target": {
+    "act": "Bharatiya Nyaya Sanhita, 2023",
+    "section": "103",
+    "sub_section": null,
+    "title": "Punishment for murder",
+    "chapter": "CHAPTER VI OF OFFENCES AFFECTING THE HUMAN BODY"
+  }
+}
+```
 
 ---
 
-## 🛠️ Sources, Registry PDFs & Methodology
-
-### Primary Sources
-1. **Official India Code & Gazette of India** (`indiacode.nic.in`, Legislative Department, Ministry of Law and Justice, Government of India) — 142 modern statutes, including the Constitution of India (2026 ed.), BNS/BNSS/BSA 2023, DPDP Act 2023, 4 Labour Codes, Income-tax Act 2025, and **57 India Code Central Acts enacted 2020–2026** (`68` total incl. `11` Zenodo 2020 Acts; `54` in 2021–2026).
-2. **Upstream Annotated Central Acts Dataset (774 Acts derived)** — **Sakshi Parashar (2021)**, *An annotated dataset of Central Acts enacted by the Indian Parliament for legal research*, Zenodo, DOI [`10.5281/zenodo.5088102`](https://doi.org/10.5281/zenodo.5088102) (Concept DOI: [`10.5281/zenodo.5088101`](https://doi.org/10.5281/zenodo.5088101), CC BY 4.0; 858 Central Acts 1838–2020 extracted with `pdfminer.six`).
-3. **Public Web Consolidation (`1872-1`)** — Indian Evidence Act, 1872 (`pre-repeal`, marked `replaced` by BSA 2023).
-4. **NCRB *Sankalan* Transition Tables** — source of the 6 audited bidirectional criminal concordance tables (`2,629` records).
-
-### Four Official Legislative Department Status / Registry PDFs Used
-Legal status reconciliation (`in_force`, `repealed`, `replaced`, `partly_repealed`, `struck_down`) cross-checked Act number, year, and title against all four official Legislative Department PDFs:
-
-| Registry PDF Filename | Purpose |
-|---|---|
-| `alphabetical_list_of_central_acts.pdf` | Official alphabetical list of Central Acts (cross-check for active/spent listings) |
-| `chronological_list_of_central_acts.pdf` | Official chronological list with footnotes (e.g., SC struck-down note on `2005-49` NTT Act, `1983-39` IMDT Act) |
-| `List_of_Repealed_Acts_1950-May2014.pdf` | Repealed Acts register (1950 – May 2014) — *never applied blindly* (checked against current lists to avoid false repeals of live Acts like Army Act 1950, Air Force Act 1950, RPA 1950) |
-| `List_of_Repealed_Laws_June2014-December2026.pdf` | Repealed laws register (June 2014 – December 2026) |
-
-### Key Cleaning & Quality Highlights (`v1.1` → `v2.3.1`)
-- Merged **91 overlapping Acts** deterministically (preferring newer India Code editions where applicable).
-- **Split 43 missing merged sections** across 29 host sections (DPDP `42–44`, IR Code `101–104`, IBC `67B–C`, Companies `378G/L/ZH/ZS/393A/418A`, Arbitration `29A`, Dowry `8A`, Customs `30A/73A`, Wildlife `38O/49I/49O`, etc.).
-- **Backfilled `1961-43` (*Income-tax Act, 1961*)** cleanly from the Finance Act 2019 India Code PDF (`537 → 0` empty non-stub sections; `s.10` restored to `126,656` chars, `s.14` to `334` chars, `s.83–85` cleaned to `[Omitted.]`).
-- **Fixed critical errors:** `CONSTITUTION-1950` Art. 393, `BNSS` `s.58` (was duplicate of `s.59`), `1887-12` `s.88→38` & dup `s.40`, `1976-13` `s.2` dup `s.3–27`, `1952-31` `s.23` 1974 Rules moved to `schedules`, `1989-39` `s.51` dup `s.54`, `6` `STATEMENT OF OBJECTS AND REASONS` blocks stripped, `10` missed footnotes moved to `footnotes`, `25` `2025-30` titles + `s.407/408` split + `3` PUA formulas (`N = K × (L / M)`, `A × (B / C)`, `A = B × (C / D)`), `47` leading `PART` banners, `63` `1938-4` lone page numbers, and `3` fused prefixes (`653B.`, `253N.`, `37ZA.`).
-- **Zero-risk chunk export:** `scripts/build_sections_chunked.py` produces `47,988` lossless chunks (`0` dropped chars, `0` duplicate IDs, `max=2,398` chars) without mutating raw text.
-
----
-
-## ⚡ Quick Start (Python)
+## ⚡ Quick Start (Tested Python Code)
 
 ```python
 import json
 
-# 1. Load ML-ready sub-section chunks (recommended for RAG, embeddings & rerankers)
-chunks = []
-with open("data/sections_chunked.jsonl", encoding="utf-8") as f:
+# 1. Load the list of all 917 Acts
+acts = [json.loads(line) for line in open("data/acts.jsonl", encoding="utf-8")]
+print("Total Acts:", len(acts))
+
+# 2. Look up BNS Section 103 (Punishment for murder)
+with open("data/sections.jsonl", encoding="utf-8") as f:
     for line in f:
         row = json.loads(line)
-        # Example: keep only active/operative chunks from 2026 India Code sources
-        if row["section_status"] not in ("omitted", "repealed") and row["text_as_of"] == "2026":
-            chunks.append(row)
-print(f"Operative 2026 chunks: {len(chunks):,}")
+        if row["act_id"] == "2023-45" and row["section_number"] == "103":
+            print(row["section_title"], "->", row["text"][:100], "...")
+            break
 
-# 2. Load full footnotes & schedules for any Act (stored in data/acts/*.json)
-with open("data/acts/1961-43_the_income_tax_act_1961.json", encoding="utf-8") as f:
-    it61 = json.load(f)
-print("IT61 footnotes:", len(it61["supplementary_material"]["footnotes"]))
-print("IT61 schedules:", len(it61["supplementary_material"]["schedules"]))
+# 3. Load smaller chunks for AI/RAG apps (skip omitted or repealed sections)
+with open("data/sections_chunked.jsonl", encoding="utf-8") as f:
+    active_chunks = [
+        json.loads(line)
+        for line in f
+        if json.loads(line)["section_status"] not in ("omitted", "repealed")
+    ]
+print("Active chunks ready for AI/RAG:", len(active_chunks))
 
-# 3. Query bidirectional criminal concordance mappings (IPC -> BNS)
+# 4. Load footnotes and schedules for a single Act
+it61 = json.load(open("data/acts/1961-43_the_income_tax_act_1961.json", encoding="utf-8"))
+print("Footnotes:", len(it61["supplementary_material"]["footnotes"]))
+print("Schedules:", len(it61["supplementary_material"]["schedules"]))
+
+# 5. Find what IPC 302 became in BNS
 with open("data/mappings.jsonl", encoding="utf-8") as f:
-    ipc_302 = next(
-        json.loads(l) for l in f
-        if '"ipc_to_bns"' in l and '"lookup_key": "302"' in l
-    )
-print(ipc_302["mapping_statement"])
+    for line in f:
+        m = json.loads(line)
+        if m["direction"] == "ipc_to_bns" and m["lookup_key"] == "302":
+            print(m["mapping_statement"])
+            break
 ```
 
 ---
 
-## 📜 License, Attribution & Citation
+## 🛠️ Sources & How It Was Built
 
-- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Free for academic, civic, and commercial use with attribution.
-- **Underlying Statute Texts:** Public records of the Government of India (India Code / Gazette of India / Legislative Department).
-- **Upstream Dataset Credit:** This corpus builds upon and cleans 774 Central Acts originally collected and released by **Sakshi Parashar (2021)** under CC BY 4.0. Please cite **both** datasets in research publications:
+This corpus combines two main collections into one uniform format (merging 91 overlapping Acts and keeping the newer version whenever both existed):
+
+1. **My Modern Indian Laws Collection (143 Acts)** — `142` Acts parsed from official **India Code** / **Gazette of India** PDFs (including the 2026 Constitution, BNS/BNSS/BSA, DPDP Act 2023, the 4 Labour Codes, Income-tax Act 2025, and 57 Acts from 2020–2026), plus `1` public web copy of the replaced Indian Evidence Act, 1872 (`1872-1`).
+2. **Annotated Central Acts Dataset (774 Acts)** — Derived from **Sakshi Parashar (2021)**, *An annotated dataset of Central Acts enacted by the Indian Parliament for legal research* (Zenodo DOI: [`10.5281/zenodo.5088102`](https://doi.org/10.5281/zenodo.5088102), CC BY 4.0). The missing sections of the Income-tax Act, 1961 (`1961-43`) were filled from the 2019 India Code PDF.
+3. **Criminal Law Mapping Tables (2,629 links)** — Based on the official **NCRB *Sankalan*** transition tables.
+4. **Legal Status Reference PDFs (Legislative Department, Ministry of Law and Justice, GoI):**
+   - `alphabetical_list_of_central_acts.pdf`
+   - `chronological_list_of_central_acts.pdf`
+   - `List_of_Repealed_Acts_1950-May2014.pdf` *(checked against current lists before marking anything repealed)*
+   - `List_of_Repealed_Laws_June2014-December2026.pdf`
+
+---
+
+## 🔗 Other Related Datasets & Links
+
+| Resource | Links |
+|---|---|
+| **Indian Legal Knowledge Base (150-Act JSON Corpus)** | [Hugging Face](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json) · [Kaggle](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-json) · [GitHub](https://github.com/GSMS-B/indian-legal-knowledge-base-json) · [Internet Archive](https://archive.org/details/indian-legal-knowledge-base-json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25677267) |
+| **Indian Legal Knowledge Base (Source PDFs)** | [Hugging Face](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf) · [Kaggle](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-pdf) · [GitHub](https://github.com/GSMS-B/indian-legal-knowledge-base-pdf) |
+| **Live Indian Legal MCP Server** | [Hugging Face Space](https://huggingface.co/spaces/GSMS-B/indian-legal-mcp) |
+| **Upstream Zenodo Dataset (Sakshi Parashar, 2021)** | [Zenodo 5088102](https://doi.org/10.5281/zenodo.5088102) · [Concept DOI 5088101](https://doi.org/10.5281/zenodo.5088101) |
+
+---
+
+## ⚠️ Limitations (Simple & Honest)
+
+- **Some Acts reflect older text (up to around 2020):** Most of the 774 Acts from the Zenodo dataset (`773` Acts, about 67% of sections) represent the law up to around **2020**. The Income-tax Act, 1961 is from **2019**. The 142 India Code Acts reflect updates up to **2026**. Check `text_as_of` in `data/sections_chunked.jsonl` to see how recent any section is.
+- **Not every Indian law is here:** This covers **917 Central Acts**. About `80` older or smaller Central Acts are not included. State Acts, Rules, Circulars, and Gazette Notifications are also not included.
+- **Occasional parsing errors may remain:** Because these files were extracted automatically from long, complex PDF documents, small parsing, formatting, or spacing errors may still appear in isolated sections. Always double-check important provisions against the official PDFs.
+- **Some State changes are inside central text:** About 417 sections still include State amendment notes inside the same text box (for example, in CrPC, Stamp Act, and Forest Act).
+- **If you are training an AI model:** Keep all sections of the same Act together in either train OR test (split by `act_id`), because similar standard lines repeat across different Acts.
+- **Not legal advice:** This dataset is for learning, research, and software/AI projects. Always double-check against the official Gazette of India before relying on a law in real life.
+
+---
+
+## 📜 License, Credits & How to Cite
+
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) — free to use, share, and build on with credit.
+- **Underlying laws:** Public records of the Government of India (India Code / Gazette of India / Legislative Department).
+- **Please credit both upstream sources when citing this work:**
 
 ```bibtex
+@dataset{indian_legal_knowledge_base_2026,
+  author       = {GSMS-B},
+  title        = {Indian Legal Knowledge Base: Complete Structured JSON Corpus of 102 Indian Acts and Codes (111 Structured Files, 12,176 Sections)},
+  year         = {2026},
+  publisher    = {Hugging Face},
+  version      = {3.0.0},
+  url          = {https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json}
+}
+
 @dataset{parashar_2021_annotated_central_acts,
   author       = {Parashar, Sakshi},
   title        = {An annotated dataset of Central Acts enacted by the Indian Parliament for legal research},
@@ -214,20 +274,18 @@ print(ipc_302["mapping_statement"])
   url          = {https://doi.org/10.5281/zenodo.5088102}
 }
 
-@dataset{bugatha_2026_indian_central_acts_unified,
+@dataset{bugatha_2026_indian_legal_central_acts_corpus,
   author       = {Bugatha, Ganasyam Mani Sankar},
-  title        = {Indian Central Acts Unified Corpus (v2.3.1): 917 Acts, 40,679 Sections \& 47,988 Lossless ML Chunks},
+  title        = {Indian Legal: Central Acts Corpus (1838–2026)},
   year         = {2026},
-  version      = {v2.3.1},
+  version      = {v2.3.2},
   license      = {CC-BY-4.0},
-  note         = {Maintained independently by GSMS-B. Incorporates 774 Central Acts derived from Parashar (2021), Zenodo DOI: 10.5281/zenodo.5088102.}
+  note         = {Maintained independently by GSMS-B. Built from India Code, Indian Legal Knowledge Base, and Parashar (2021) Zenodo DOI: 10.5281/zenodo.5088102.}
 }
 ```
 
 > **Related Paper (Upstream Dataset):** Parashar, S. et al. (2023). *CASRank: A ranking algorithm for legal statute retrieval*. DOI: [`10.1007/s11042-023-15464-0`](https://doi.org/10.1007/s11042-023-15464-0).
 
----
-
 <div align="center">
-  <sub>Independently curated and maintained by <b>Ganasyam Mani Sankar Bugatha (<a href="https://github.com/GSMS-B">GSMS-B</a>)</b> · Not legal advice · Verify against the official Gazette of India.</sub>
+  <sub>Independently curated and maintained by <b>Ganasyam Mani Sankar Bugatha (<a href="https://github.com/GSMS-B">GSMS-B</a>)</b> · Not legal advice.</sub>
 </div>

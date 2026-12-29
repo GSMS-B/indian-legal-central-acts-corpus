@@ -1,5 +1,5 @@
 {
-  "version": "2.3.1",
+  "version": "2.3.2",
   "total_acts": 917,
   "total_sections": 40679,
   "total_mappings": 2629,
@@ -50,12 +50,11 @@
     "constitutional": 1,
     "in_force": 775,
     "partly_repealed": 25,
-    "repealed": 37,
+    "repealed": 44,
     "replaced": 69,
-    "struck_down": 3,
-    "unverified": 7
+    "struck_down": 3
   },
-  "status_review_count": 7,
+  "status_review_count": 0,
   "overlaps_kept_modern_lt_zenodo": [
     {
       "act_id": "1970-39",
@@ -162,6 +161,9 @@
     "v2_3_1": {
       "bnss_s58_restored_from_pdf": 1,
       "fused_heading_prefixes_stripped": 3
+    },
+    "v2_3_2": {
+      "unverified_resolved_to_repealed": 7
     }
   }
 }

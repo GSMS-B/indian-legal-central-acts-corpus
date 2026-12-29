@@ -1,4 +1,4 @@
-# Unified Indian Legal Corpus — Frozen Release Report (v2.3.1)
+# Unified Indian Legal Corpus — Frozen Release Report (v2.3.2)
 
 Built cleanly inside `unified_corpus/`. **Zero original files or folders were modified.**
 
@@ -44,10 +44,10 @@ Built cleanly inside `unified_corpus/`. **Zero original files or folders were mo
 | `constitutional` | 1 | — |
 | `in_force` | 775 | `−1` (`2005-49` moved to `struck_down`) |
 | `partly_repealed` | 25 | — |
-| `repealed` | 37 | `+2` (`1905-4`, `1978-11` moved from `replaced`; `replaced_by=None`) |
+| `repealed` | 44 | `+7` (all `7` remaining `unverified` Acts resolved as `repealed` in `v2.3.2`) |
 | `replaced` | 69 | `−2` |
 | `struck_down` | 3 | `+1` (`2005-49` *National Tax Tribunal Act, 2005*) |
-| `unverified` | 7 | — |
+| `unverified` | 0 | `−7` (all resolved in `v2.3.2`) |
 | **Total** | **917** | |
 
 ## Honest `text_source` Breakdown
@@ -82,7 +82,8 @@ Built cleanly inside `unified_corpus/`. **Zero original files or folders were mo
 - **`v2.3.1` (Final Freeze — Surgical Fixes + Separate ML Chunk Export):**
   - `bnss_s58_restored_from_pdf`: **1** (`2023-46` s.58 replaced duplicate s.59 text with verified BNSS PDF s.58 text)
   - `fused_heading_prefixes_stripped`: **3** (`2003-12` `s.53B` `'653B.'`, `2003-12` `s.53N` `'253N.'`, `2013-18` `s.378ZA` `'37ZA.'`)
-  - **Separate ML Export (`build_sections_chunked.py` → `sections_chunked.jsonl`, read-only on source files):** `47,988` chunks (`4,274` sections split, `0` char-loss, `0` duplicate `chunk_id`s, `max=2,398` chars, `~66.4 MB`), enriched with `text_source`, `text_as_of` (`2026: 15,389`, `2020: 30,587`, `2019-hybrid: 1,807`, `pre-repeal: 205`), and derived `section_status` (`omitted: 832`, `repealed: 1,657`, `in_force: 38,111`, `replaced: 6,596`, `constitutional: 550`, `partly_repealed: 118`, `struck_down: 78`, `unverified: 46`).
+  - **Separate ML Export (`build_sections_chunked.py` → `sections_chunked.jsonl`, read-only on source files):** `47,988` chunks (`4,274` sections split, `0` char-loss, `0` duplicate `chunk_id`s, `max=2,398` chars, `~66.4 MB`), enriched with `text_source`, `text_as_of` (`2026: 15,389`, `2020: 30,587`, `2019-hybrid: 1,807`, `pre-repeal: 205`), and derived `section_status` (`omitted: 832`, `repealed: 1,703`, `in_force: 38,111`, `replaced: 6,596`, `constitutional: 550`, `partly_repealed: 118`, `struck_down: 78`).
+- **`v2.3.2`:** Resolved all `7` remaining `unverified` Acts (`1932-23`, `1948-52`, `1959-42`, `1961-49`, `1967-28`, `1993-41`, `1999-40`) to `repealed` (`unverified = 0`, `repealed = 44`).
 
 ## Preserved Design Choices & Training Note
 - **Train/Val/Test Splitting:** Always split by **`act_id`** (not randomly by section/chunk) so boilerplate passages across Acts (`958` cross-Act duplicates) do not leak across splits.
