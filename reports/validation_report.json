@@ -1,5 +1,5 @@
 {
-  "version": "2.3.2",
+  "version": "2.3.3",
   "total_acts": 917,
   "total_sections": 40679,
   "total_mappings": 2629,
@@ -48,10 +48,11 @@
   },
   "status_breakdown": {
     "constitutional": 1,
-    "in_force": 775,
+    "in_force": 770,
     "partly_repealed": 25,
     "repealed": 44,
     "replaced": 69,
+    "spent": 5,
     "struck_down": 3
   },
   "status_review_count": 0,
@@ -76,7 +77,7 @@
     "1952-38 (Delhi and Ajmer Rent Control Act, 1952) is marked 'repealed' (phased territorial repeal across 3 Acts) with replaced_by=null.",
     "1962-56 (State-Associated Banks (Misc. Provisions) Act, 1962): kept 'repealed' per Repealing and Amending Act, 2016 (23 of 2016), though also listed on current lists.",
     "Struck-down Acts (3): 1983-39 (IMDT Act, 1983), 2005-49 (National Tax Tribunal Act, 2005 — added in v2.3), and 2014-40 (NJAC Act, 2014), each with exact Supreme Court Constitution Bench citations.",
-    "Pending Gazette commencement / external-review notes (left unchanged pending primary Gazette verification): 2006-22, 2007-43, 2009-24, 2009-40, 2011-5 (marked 'Spent' on official lists; corpus uses 7-value enum without 'spent'); 1885-13, 1933-17, 2002-33, 2026-23, 1952-19 (commencement notification edge cases); 2023-22 (DPDP staged commencement); 1995-43 (Waqf Act text is 2020 Zenodo snapshot prior to 2025 amendment).",
+    "Pending Gazette commencement / external-review notes (left unchanged pending primary Gazette verification): 1885-13, 1933-17, 2002-33, 2026-23, 1952-19 (commencement notification edge cases); 2023-22 (DPDP staged commencement); 1995-43 (Waqf Act text is 2020 Zenodo snapshot prior to 2025 amendment).",
     "INT_SECTION_GAP checks: confirmed absent from both TOC and body of source India Code PDFs (no parser drops) for 1925-39 (s.52, s.391), 1934-2 (s.41), 1970-39 (s.95–98), and 1981-14 (s.40–41); for 2016-31 (IBC), s.55–58 (Chapter IV) were omitted by the Insolvency and Bankruptcy Code (Amendment) Act, 2026 (6 of 2026), s. 39 (w.e.f. 26.05.2026, p.78 of insolvency_bankruptcy_code_2016.pdf).",
     "Preserved design choices: 424 sections retain State amendments inline (not silently dropped); 7,000+ footnote bracket markers like '1[...' remain linked to supplementary_material.footnotes; sections.jsonl mirrors parent Act status."
   ],
@@ -164,6 +165,17 @@
     },
     "v2_3_2": {
       "unverified_resolved_to_repealed": 7
+    },
+    "v2_3_3": {
+      "in_force_marked_spent": 5,
+      "spent_act_ids": [
+        "2006-22",
+        "2007-43",
+        "2009-24",
+        "2009-40",
+        "2011-5"
+      ],
+      "spent_sections": 28
     }
   }
 }

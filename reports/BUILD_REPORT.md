@@ -1,4 +1,4 @@
-# Unified Indian Legal Corpus — Frozen Release Report (v2.3.2)
+# Unified Indian Legal Corpus — Frozen Release Report (v2.3.3)
 
 Built cleanly inside `unified_corpus/`. **Zero original files or folders were modified.**
 
@@ -37,17 +37,17 @@ Built cleanly inside `unified_corpus/`. **Zero original files or folders were mo
   - **Remaining `8` `FAIL` rows are identical to `v2.2.1`:** `5` `INT_SECTION_GAP`, `2` `CHAPTER_HEADER_IN_TEXT` (`1961-43` `s.280E` & `2013-30` `s.30` — both legitimate statutory text), `1` `STALE_CHAPTER_NUMBER` (`1961-43` `s.280E`), `1` `TRUNCATED_SECTION_TITLE` (`1872-9` `s.55` ends `"agreed upon"`).
   - **`ZENODO_LOW_WORD_COV` (`19` WARN):** increased from `13` solely because duplicate `3–27` (`1976-13`), duplicate `54` (`1989-39`), `1974 Rules` (`1952-31`), and `THE SCHEDULE` blocks (`1873-5`, `1880-1`, `1937-1`, `1983-48`) were cleanly separated/moved into `supplementary_material.schedules`.
 
-## Legal Status Breakdown (7-Value Enum, NO `spent`, NO `"—"` Placeholders)
+## Legal Status Breakdown (7-Value Enum, NO `"—"` Placeholders)
 
-| Status | Unique Acts | Change vs. v2.2.1 |
+| Status | Unique Acts | Change vs. v2.3.2 |
 |---|---:|---|
 | `constitutional` | 1 | — |
-| `in_force` | 775 | `−1` (`2005-49` moved to `struck_down`) |
+| `in_force` | 770 | `−5` (`2006-22`, `2007-43`, `2009-24`, `2009-40`, `2011-5` moved to `spent`) |
 | `partly_repealed` | 25 | — |
-| `repealed` | 44 | `+7` (all `7` remaining `unverified` Acts resolved as `repealed` in `v2.3.2`) |
-| `replaced` | 69 | `−2` |
-| `struck_down` | 3 | `+1` (`2005-49` *National Tax Tribunal Act, 2005*) |
-| `unverified` | 0 | `−7` (all resolved in `v2.3.2`) |
+| `repealed` | 44 | — |
+| `replaced` | 69 | — |
+| `spent` | 5 | `+5` (5 temporary Delhi Laws Special Provisions Acts expired via sunset clauses) |
+| `struck_down` | 3 | — |
 | **Total** | **917** | |
 
 ## Honest `text_source` Breakdown
@@ -84,6 +84,7 @@ Built cleanly inside `unified_corpus/`. **Zero original files or folders were mo
   - `fused_heading_prefixes_stripped`: **3** (`2003-12` `s.53B` `'653B.'`, `2003-12` `s.53N` `'253N.'`, `2013-18` `s.378ZA` `'37ZA.'`)
   - **Separate ML Export (`build_sections_chunked.py` → `sections_chunked.jsonl`, read-only on source files):** `47,988` chunks (`4,274` sections split, `0` char-loss, `0` duplicate `chunk_id`s, `max=2,398` chars, `~66.4 MB`), enriched with `text_source`, `text_as_of` (`2026: 15,389`, `2020: 30,587`, `2019-hybrid: 1,807`, `pre-repeal: 205`), and derived `section_status` (`omitted: 832`, `repealed: 1,703`, `in_force: 38,111`, `replaced: 6,596`, `constitutional: 550`, `partly_repealed: 118`, `struck_down: 78`).
 - **`v2.3.2`:** Resolved all `7` remaining `unverified` Acts (`1932-23`, `1948-52`, `1959-42`, `1961-49`, `1967-28`, `1993-41`, `1999-40`) to `repealed` (`unverified = 0`, `repealed = 44`).
+- **`v2.3.3`:** Marked the `5` self-expiring Delhi Laws (Special Provisions) Acts (`2006-22`, `2007-43`, `2009-24`, `2009-40`, `2011-5`; `28` sections, `37` chunks) as `spent` (`in_force: 775 → 770`, `spent: 0 → 5`, `repealed_by` remains `null`). Left `2011-20` and `1985-61` untouched as `in_force`.
 
 ## Preserved Design Choices & Training Note
 - **Train/Val/Test Splitting:** Always split by **`act_id`** (not randomly by section/chunk) so boilerplate passages across Acts (`958` cross-Act duplicates) do not leak across splits.
@@ -91,5 +92,5 @@ Built cleanly inside `unified_corpus/`. **Zero original files or folders were mo
 - **~7,000 footnote bracket markers** (`1[...]`) are preserved to keep links to `supplementary_material.footnotes` inside `acts/*.json` (`8,623` footnotes across `726` Acts, `769` schedules across `374` Acts).
 - **Zenodo ~2020 snapshot:** `774` Acts reflect pre-2021 text (e.g., `1995-43` Waqf Act prior to the 2025 amendment).
 - **80 Central Acts absent (`missing_acts.csv`):** `9` spent, `1` repealed, `70` active/other outside current Zenodo + Modern PDF scope.
-- **5 Gazette commencement / 5 Delhi `spent` Acts** left unchanged pending primary Gazette verification (documented in `validation_report.json`).
+- **5 Gazette commencement edge cases** left unchanged pending primary Gazette verification (documented in `validation_report.json`); the 5 Delhi `spent` Acts were resolved in `v2.3.3`.
 - **Known minor `v2.4` parser backlog (deferred from the `v2.3.1` freeze):** `7` of the `10` empty non-stub Zenodo sections are trapped inside their preceding section with OCR/formatting quirks; `9` hyphenated central-Act sections (`-I`/`-O`/`-OA`) remain merged inside their preceding section; `18` `2025-30` (*Income-tax Act, 2025*) sections retain a duplicated prefix fragment at the start of `text`; `7` embedded footnote lines (`1899-2` s.50, `1999-47` s.158, `2025-30` s.280/393–396); `1` PUA `\uf02a` in `1934-2` s.23 `section_title`; `22` trailing footnote-prefixed `PART`/`CHAPTER` banners; and `2` OCR-spaced split titles (`2013-18` s.378L/378ZS).

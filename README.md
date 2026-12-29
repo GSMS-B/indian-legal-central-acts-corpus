@@ -11,7 +11,7 @@
 ![Sections](https://img.shields.io/badge/Sections-40%2C679-0369A1.svg?style=for-the-badge)
 ![Chunks](https://img.shields.io/badge/Smaller%20Chunks-47%2C988-0F766E.svg?style=for-the-badge)
 ![Mappings](https://img.shields.io/badge/Criminal%20Mappings-2%2C629-7C3AED.svg?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-v2.3.2-16A34A.svg?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-v2.3.3-16A34A.svg?style=for-the-badge)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-F59E0B.svg?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 
 [![My Zenodo DOI](https://img.shields.io/badge/My%20Zenodo%20DOI-10.5281%2Fzenodo.25677267-0A66C2.svg?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25677267)
@@ -56,10 +56,11 @@ You can use it for:
 
 | Status | Number of Acts | Plain Meaning |
 |---|---:|---|
-| `in_force` | **775** | Currently active law |
+| `in_force` | **770** | Currently active law |
 | `replaced` | **69** | Replaced by a newer Act (for example, IPC → BNS, Income-tax Act 1961 → 2025) |
 | `repealed` | **44** | Cancelled / removed by Parliament (with no direct replacement Act; includes 7 historical amending Acts verified in v2.3.2) |
 | `partly_repealed` | **25** | Amendment Acts where only some parts were later cancelled |
+| `spent` | **5** | Temporary Acts whose own expiry date has passed (the 2006–2011 Delhi Laws Special Provisions Acts; no separate repealing Act) |
 | `struck_down` | **3** | Cancelled by the Supreme Court of India (`IMDT Act 1983`, `NTT Act 2005`, `NJAC Act 2014`) |
 | `constitutional` | **1** | The Constitution of India (2026 edition) |
 
@@ -280,7 +281,7 @@ This corpus combines two main collections into one uniform format (merging 91 ov
   author       = {Bugatha, Ganasyam Mani Sankar},
   title        = {Indian Legal: Central Acts Corpus (1838–2026)},
   year         = {2026},
-  version      = {v2.3.2},
+  version      = {v2.3.3},
   license      = {CC-BY-4.0},
   note         = {Maintained independently by GSMS-B. Built from India Code, Indian Legal Knowledge Base (v3.2.0), and Parashar (2021) Zenodo DOI: 10.5281/zenodo.5088102.}
 }
