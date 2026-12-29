@@ -1,0 +1,48 @@
+{
+  "act_id": "1968-3",
+  "act_name": "THE JAMMU AND KASHMIR REPRESENTATION OF THE PEOPLE (SUPPLEMENTARY) ACT, 1968",
+  "year": 1968,
+  "act_number": "3",
+  "enactment_date": "1968-03-23",
+  "act_definition": "An Act to supplement the Jammu and Kashmir Representation of the People Act, 1957.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "a1968-3.json",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and commencement.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Jammu and Kashmir Representation of the People (Supplementary) Act, 1968.\n(2) It shall be deemed to have come into force on the 9th day of February, 1968."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Application of sections 116A, 116B and 116C of the Representation of the People Act, 1951, to orders made by Jammu and Kashmir High Court.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The provisions of sections 116A, 116B and 116C of the Representation of the People Act, 1951 (43 of 1951) shall, so far as may be, apply to every order made by the High Court of Jammu and Kashmir subject to the following modifications, namely:—\n(a) references therein to the High Court shall be construed as including references to the High Court of Jammu and Kashmir,\n(b) references therein to the State Legislature or to the Speaker or Chairman thereof, shall be construed as including references to the Legislature of the State of Jammu and Kashmir* and to the Speaker or Chairman thereof, and\n(c) references therein to the provisions of the Representation of the People Act, 1951 (43 of 1951), shall, in relation to the State of Jammu and Kashmir*, be construed as references to the corresponding provisions of the Jammu and Kashmir Representation of the People Act, 1957 (Jammu and Kashmir Act No. IV of 1957)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Repeal and saving.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) The Jammu and Kashmir Representation of the People (Supplementary) Ordinance, 1968 (2 of 1968) is hereby repealed.\n(2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under this Act 1957."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Section 3": {
+        "0": "*. Vide notification No. S.O. 3912(E), dated 30th October, 2019, this Act is made applicable to the Union territory of Jammu and Kashmir and the Union territory of Ladakh."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

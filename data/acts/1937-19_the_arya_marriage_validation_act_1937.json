@@ -1,0 +1,43 @@
+{
+  "act_id": "1937-19",
+  "act_name": "THE ARYA MARRIAGE VALIDATION ACT, 1937",
+  "year": 1937,
+  "act_number": "19",
+  "enactment_date": "1937-04-14",
+  "act_definition": "An Act to recognise and remove doubts as to the validity of inter-marriages current among Arya Samajists.\nWHEREAS it is expedient to recognise and place beyond doubt the validity of inter-marriages of a class of Hindus known as Arya Samajists",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1937-19.json",
+  "total_sections": 2,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and extent.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Arya Marriage Validation Act, 1937.\n2 [(2) It extends to the whole of India except 3 [the territories which, immediately before the 1st November, 1956, were comprised in Part B States] and applies also to citizens of India wherever they may be.]"
+    },
+    {
+      "section_number": "2",
+      "section_title": "Marriage between Arya Samajists not to be invalid.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Notwithstanding any provision of Hindu Law, usage or custom to the contrary no marriage contracted whether before or after the commencement of this Act between two persons being at the time of the marriage Arya Samajists shall be invalid or shall be deemed over to have been invalid by reason only of the fact that the parties at any time belonged to different castes or different sub-castes of Hindus or that either or both of the parties at any time before the marriage belonged to a religion other than Hinduism."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. This Act has been extended to Dadra and Nagar Haveli (w.e.f. 1-7-1965) by Reg. 6 of 1963, s. 2 and Sch. I.",
+        "1": "2. Subs. by the A.O. 1950, for sub-section (2).",
+        "2": "3. Subs. by the Adaptation of Laws (No. 3) Order, 1956, for “Part B States”."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

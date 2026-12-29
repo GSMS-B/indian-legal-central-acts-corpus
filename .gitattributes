@@ -1,0 +1,5 @@
+# Git LFS tracking for large JSONL datasets & images
+data/sections.jsonl filter=lfs diff=lfs merge=lfs -text
+data/sections_chunked.jsonl filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text

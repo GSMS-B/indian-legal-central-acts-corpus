@@ -1,0 +1,72 @@
+{
+  "act_id": "1961-49",
+  "act_name": "THE ASSAM MUNICIPAL (MANIPUR AMENDMENT) ACT, 1961",
+  "year": 1961,
+  "act_number": "49",
+  "enactment_date": "1961-12-07",
+  "act_definition": "An Act further to amend the Assam Municipal Act, 1956 as in force in the Union territory of Manipur.",
+  "status": "unverified",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1961-49.json",
+  "total_sections": 7,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and commencement.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Assam Municipal (Manipur Amendment) Act, 1961.\n(2) It shall come into force on such date as the Chief Commissioner, Manipur may, by notification in the Official Gazette, appoint."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Substitution of new section for section 14.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In the Assam Municipal Act, 1956 (Assam Act XV of 1957), as in force in the Union territory of Manipur (hereinafter referred to as the principal Act), for section 14, the following section shall be substituted, namely:—\n‘14. Electors and electoral rolls.—(1) The persons entitled to vote at elections of Commissioners shall be the persons registered, by virtue of the provisions of the Constitution and the Representation of the People Act, 1950 (43 of 1950), as voters at elections to the House of the People.\n(2) So much of the electoral roll for any parliamentary constituency for the time being in force as relates to the areas comprised within a ward shall be deemed to the electoral roll for that ward for the purposes of this Act.\nExplanation.—In sub-section (2), the expression “parliamentary constituency” has the meaning assigned to it under the Representation of the People Act, 1950 (43 of 1950).’."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Amendment of section 15.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In section 15 of the principal Act, for clause (i), the following clause shall be substituted, namely:—\n“(i) is not registered as an elector in the electoral roll for a ward, or”"
+    },
+    {
+      "section_number": "4",
+      "section_title": "Insertion of new section 15A.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "After section 15 of the principal Act, the following section shall be inserted, namely:--\n“15A. Right to vote.—(1) Every person whose name is, for the time being, entered in the electoral roll for a ward shall be entitled to vote at the election of a Commissioner from that ward.\n(2) In every ward an elector shall have as many votes as there are Commissioners to be elected from that ward but no elector shall at any election give more than one vote to any one candidate.”."
+    },
+    {
+      "section_number": "5",
+      "section_title": "Amendment of section 16.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In section 16 of the principal Act,—\n(1) for the words “by an unsuccessful candidate or person qualified to vote at the election to which such question refers, such persons”, the words “by any candidate at such election or by any elector of the ward concerned, such candidate or such elector, as the case may be”, shall be substituted:\n(2) in the second proviso, for the word “qualified” in both the places where it occurs, the word “entitled” shall be substituted."
+    },
+    {
+      "section_number": "6",
+      "section_title": "Insertion of new section 26A.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "After section 26 of the principal Act, the following section shall be inserted, namely:—\n“26. Transitional provisions for Commissioners of, and general election to, Imphal Municipal Board.—Notwithstanding anything in this Act or in any notification, rule or order issued or made thereunder,—\n(a) the Commissioners of the Imphal Municipal Board holding office immediately before the commencement of the Assam Municipal (Manipur Amendment) Act, 1961 shall cease to hold office on and on and form such date as the Chief Commissioner may be notification in the Manipur Gazette specify;\n(b) the general election of Commissioners of that Board to be held for the first time after such commencement shall be held and completed before such date as the Chief commissioner may by a like notification specify.”."
+    },
+    {
+      "section_number": "7",
+      "section_title": "Amendment of section 301.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In section 301 of the principal Act, in sub-section (2),—\n(a) in clause (i), the words “ the qualifications and disqualifications and registration of voters”, shall be omitted;\n(b) after clause (i), the following clause shall be inserted, namely:—\n“(ia) provide for the manner of the splitting up of electoral rolls for parliamentary constituencies, into parts for the purpose of constituting one or more of such parts into the electoral roll for a ward, and the appointment of the officer or authority by whom such splitting up is to be carried out;”."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

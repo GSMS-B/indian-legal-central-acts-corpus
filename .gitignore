@@ -1,0 +1,10 @@
+# Python / OS / Scratch
+__pycache__/
+*.py[cod]
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+_source_pdfs/
+_reparsed_modern/
+_v2_2_part_a_log.json

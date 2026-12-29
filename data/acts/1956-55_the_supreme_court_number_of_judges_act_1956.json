@@ -1,0 +1,41 @@
+{
+  "act_id": "1956-55",
+  "act_name": "THE SUPREME COURT (NUMBER OF JUDGES) ACT, 1956",
+  "year": 1956,
+  "act_number": "55",
+  "enactment_date": "1956-09-16",
+  "act_definition": "An Act to provide for an increase in the number of Judges of the Supreme Court, excluding the Chief Justice.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "a1956-55.json",
+  "total_sections": 2,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This act may be called the Supreme Court (Number of Judges) Act, 1956."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Maximum number of Supreme Court Judges other than Chief Justice.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The maximum number of Judges of the Supreme Court, excluding the Chief Justice of India, shall be 1[thirty-three]."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. Subs. by Act 37 of 2019, s. 2, for “thirty” (w.e.f. 09-08-2019)."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

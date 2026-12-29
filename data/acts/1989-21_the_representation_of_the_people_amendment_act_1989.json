@@ -1,0 +1,65 @@
+{
+  "act_id": "1989-21",
+  "act_name": "THE REPRESENTATION OF THE PEOPLE (AMENDMENT) ACT, 1989",
+  "year": 1989,
+  "act_number": "21",
+  "enactment_date": "1989-05-22",
+  "act_definition": "An Act further to amend the Representation of the People Act, 1950.",
+  "status": "partly_repealed",
+  "repealed_by": "The Repealing and Amending Act, 2001 (30 of 2001)",
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1989-21.json",
+  "total_sections": 6,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Representation of the People (Amendment) Act, 1989."
+    },
+    {
+      "section_number": "2",
+      "section_title": "[Omitted.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 9.] Omitted by the Repealing and Amending Act, 2001 (30 of 2001), s. 2 and the First Schedule (w.e.f. 3-9-2001)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "[Omitted.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 14.] Omitted by s. 2 and the First Schedule, ibid. (w.e.f. 3-9-2001)."
+    },
+    {
+      "section_number": "4",
+      "section_title": "[Omitted.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 19.] Omitted by s. 2 and the First Schedule, ibid. (w.e.f. 3-9-2001)."
+    },
+    {
+      "section_number": "5",
+      "section_title": "[Omitted.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of Fourth Schedule.] Omitted by s. 2 and the First Schedule, ibid. (w.e.f. 3-9-2001)."
+    },
+    {
+      "section_number": "6",
+      "section_title": "Validation.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "All things done and all steps taken, before the commencement of this section, in relation to the preparation or revision of electoral rolls under Part III of the principal Act in the year 1989 shall, in so far as they are in conformity with the provisions of the principal Act, as amended by sections 3 and 4 of this Act, be deemed to have been done or taken under the principal Act as amended by those sections as if the principal Act as so amended was in force at the time such things were done or such steps were taken."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

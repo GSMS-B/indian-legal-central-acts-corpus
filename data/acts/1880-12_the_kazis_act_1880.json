@@ -1,0 +1,60 @@
+{
+  "act_id": "1880-12",
+  "act_name": "THE KAZIS ACT, 1880",
+  "year": 1880,
+  "act_number": "12",
+  "enactment_date": "1880-07-09",
+  "act_definition": "An Act for the appointment of persons to the Office of Ka’zi’.\nWHEREAS by the preamble to Act No. 11 of 18642 (An Act to repeal the law relating to the offices of Hindu and Muhammadan Law officers and to the offices of Ka’zi’-ul-Kuzaat and of Ka’zi’, and to abolish the former offices) it was (among other things) declared that it was declared that it was inexpedient that the appointment of the Kazi-ul-Kuzaat, or of City, Town or Pargana Ka’zi’s should be made by the Government, and by the same Act the enactments relating to the appointment by the Government of the said officers were repealed; and whereas by the usage of the Muhammadan community in some parts of 3[India] the presence of Ka’zi’s appointed by the Government is required at the celebration of marriages and the performance of certain other rites and ceremonies, and it is therefore expedient that the Government should again be empowered to appoint persons to the office of Kazi",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1880-12.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Ka’zi’s Act, 1880;\n4* * * * *\nLocal extent.—It extends, in the first instance, only to the territories administered by the Governor of Fort Saint George in Council. 5[But the Government of any other State] may, from time to time, by notification in the Official Gazette, extend it to the whole or any part of the territories under its administration.6"
+    },
+    {
+      "section_number": "2",
+      "section_title": "Power to appoint Kazis for any local area.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Wherever it appears to the State Government that any considerable number of the Muhammadans resident in any local area desire that one or more Ka’zi’s should be appointed for such local area, the State Government may, if it thinks fit, after consulting the principal Muhammadan residents of such local area, select one or more fit persons and appoint him or them to be Ka’zi’s for such local area.\nIf any question arises whether any person has been rightly appointed Ka’zi’ under this section, the decision thereof by the State Government shall be conclusive.\nThe State Government may, if it thinks fit, suspend or remove any Ka’zi’ appointed under this section who is guilty of any misconduct in the execution of his office, or who is for a continuous period of six months absent from the local area for which he is appointed, or leaves such local area for the purpose of residing elsewhere, or is declared an insolvent, or desires to be discharged from the office, or who refuses or becomes in the opinion of the State Government unfit, or personally incapable, to discharge the duties of the office."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Naib Kazis.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Any Ka’zi’ appointed under this Act may appoint one or more persons as his Naib or Naibs to act in his place in all or any of the matters appertaining to his office throughout the whole or in any portion of the local area for which he is appointed, and may suspend or remove any naib so appointed.\nWhen any Ka’zi’ is suspended or removed under section 2, his naib or naibs (if any) shall be deemed to be suspended or removed, as the case may be."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Nothing in Act to confer judicial or administrative powers; or to render the presence of Ka’zi necessary; or to prevent any one acting as Ka’zi’.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Nothing herein contained, and no appointment made hereunder, shall be deemed—\n(a) to confer any judicial or administrative powers on any Ka’zi’ or Naib Ka’zi’ appointed hereunder; or\n(b) to render the presence of a Ka’zi’ or Naib Ka’zi’ necessary at the celebration of any marriage or the performance of any rite or ceremony; or\n(c) to prevent any person discharging any of the functions of a Ka’zi’."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. The Act has been extended to the Union territory of Lakshadweep by Reg. 2 of 1970, s. 2 and the Schedule (w.e.f. 15-10-1970)and to the Union territory of Pondicherry by Act 26 of 1968, s. 3 and the Schedule.",
+        "1": "2. Rep.by Act 8 of 1868.",
+        "2": "3. Subs. by the A.O. 1950, for “the Provinces”.",
+        "3": "4. The words “and it shall come into force at once” omitted by Act 10 of 1914, s. 3and the Second Schedule.",
+        "4": "5. Subs. by Act 3 of 1951, s. 3 and the Schedule, for “But the Government of any other Part A State or the Government of a PartC State”.",
+        "5": "6.  The  Act  has  been  extended  to  certain  places  in  the  Bombay  Presidency,  West  Bengal,  the  U.P.,  the  Punjab,  the  C.P.  andAssam."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

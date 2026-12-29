@@ -1,0 +1,93 @@
+{
+  "act_id": "1960-37",
+  "act_name": "THE BANKING COMPANIES (SECOND AMENDMENT) ACT, 1960",
+  "year": 1960,
+  "act_number": "37",
+  "enactment_date": "1960-09-19",
+  "act_definition": "An Act further to amend the Banking Companies Act, 1949.",
+  "status": "partly_repealed",
+  "repealed_by": "The Repealing and Amending Act, 1964 (52 of 1964)",
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1960-37.json",
+  "total_sections": 10,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Banking Companies (Second Amendment) Act, 1960."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Amendment of section 39.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 39.] Rep. by the Repealing and Amending Act (52 of 1964), s. 2 and the First Schedule (w.e.f. 29-12-1964)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Substitution of new sections for section 41.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Substitution of new sections for section 41.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 29-12-1964)."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Substitution of new section for section 43A.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Substitution of new section for section 43A.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 29-12-1964)."
+    },
+    {
+      "section_number": "5",
+      "section_title": "Amendment of section 44A.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 44A.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 29-12-1964)."
+    },
+    {
+      "section_number": "6",
+      "section_title": "Insertion of new section 45.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Insertion of new section 45.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 29-12-1964)."
+    },
+    {
+      "section_number": "7",
+      "section_title": "Amendment of section 45L.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 45L.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 29-12-1964)."
+    },
+    {
+      "section_number": "8",
+      "section_title": "Amendment of section 50.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 50.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 29-12-1964)."
+    },
+    {
+      "section_number": "9",
+      "section_title": "Amendment of section 51.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 51.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 29-12-1964)."
+    },
+    {
+      "section_number": "10",
+      "section_title": "Certain winding-up proceedings to be governed by original provisions.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The amendments made in the principal Act by section 3 and section 4 shall not apply to, and in relation to, the winding-up of a banking company where any preliminary dividend has been paid in the course of such winding-up before the commencement of this Act, but the provisions of the principal Act as they stood immediately before such commencement shall apply to, and in relation to, such winding-up."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

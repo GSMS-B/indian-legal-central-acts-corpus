@@ -1,0 +1,51 @@
+{
+  "act_id": "1953-41",
+  "act_name": "THE CALCUTTA HIGH COURT (EXTENSION OF JURISDICTION) ACT, 1953",
+  "year": 1953,
+  "act_number": "41",
+  "enactment_date": "1953-12-18",
+  "act_definition": "An Act to extend the jurisdiction of the High Court at Calcutta to Chandernagore and the Andaman and Nicobar Islands.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1953-41.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Calcutta High Court (Extension of Jurisdiction) Act, 1953."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Extension of jurisdiction of Calcutta High Court to Chandernagore and Andaman and Nicobar Islands.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The jurisdiction of the High Court at Calcutta shall extend to Chandernagore and Andaman and Nicobar Islands and shall, as from the 2nd day of May, 1950, be deemed to have extended to Chandernagore, and the said High Court shall, for all purposes be deemed to be the High Court for Chandernagore and the Andaman and Nicobar Islands."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Effect of certain orders.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Any order made—\n(i) by the highest court of appeal in relation to Chandernagore before the 2nd day of May, 1950, or in any proceeding pending before that Court on that day; or\n(ii) by the Chief Commissioner of the Andaman and Nicobar Islands before the commencement of this Act in the discharge of his functions as the High Court for those Islands,\nshall for all purposes have effect, not only as an order of that Court, or as the case may be, of the Chief Commissioner, but also as if it were an order made by the High Court at Calcutta."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Power to make rules.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Subject to the provisions of any law for the time being in force, the High Court at Calcutta may make rules to carry out the purposes of this Act and for the purpose of effectively exercising its jurisdiction in or in relation to Chandernagore and the Andaman and Nicobar Islands."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

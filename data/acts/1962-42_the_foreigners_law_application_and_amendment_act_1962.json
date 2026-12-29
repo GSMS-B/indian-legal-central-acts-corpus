@@ -1,0 +1,51 @@
+{
+  "act_id": "1962-42",
+  "act_name": "THE FOREIGNERS LAW (APPLICATION AND AMENDMENT) ACT, 1962",
+  "year": 1962,
+  "act_number": "42",
+  "enactment_date": "1962-11-24",
+  "act_definition": "An Act to apply the Registration of Foreigners Act, 1939 and the Foreigners Act, 1946 to certain persons to whom they do not at present apply and further to amend the Foreigners Act, 1946.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1962-42.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Foreigners Law (Application and Amendment) Act, 1962."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Application of Act 16 of 1939 and Act 31 of 1946 to certain persons.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Notwithstanding anything contained in any other law for the time being in force, the provisions of the Registration of Foreigners Act, 1939, and the Foreigners Act, 1946, and of the rules and orders made thereunder shall apply to and in relation to any person who, or either of whose parents, or any of whose grand-parents was at any time a citizen or subject of any country at war with, or committing external aggression against, India or of any other country assisting the country at war with, or committing such aggression against, India, as they apply to and in relation to foreigners as defined for the purposes of those Acts."
+    },
+    {
+      "section_number": "3",
+      "section_title": "[Repealed.]",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of Act of 31 of 1946.]—Section 3 rep. by Repealing and Amending Act 56 of 1974, s. 2 and the First Schedule, (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Repeal and saving.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) The Foreigners Law (Application and Amendment) Ordinance, 1962 (5 of 1962), is hereby repealed.\n(2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under this Act, as if this Act and commenced on the 26th October, 1962."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

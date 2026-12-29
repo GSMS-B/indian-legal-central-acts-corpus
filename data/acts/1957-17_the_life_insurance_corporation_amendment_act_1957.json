@@ -1,0 +1,72 @@
+{
+  "act_id": "1957-17",
+  "act_name": "THE LIFE INSURANCE CORPORATION (AMENDMENT) ACT, 1957",
+  "year": 1957,
+  "act_number": "17",
+  "enactment_date": "1957-06-06",
+  "act_definition": "An Act to amend the Life Insurance Corporation Act, 1956.",
+  "status": "repealed",
+  "repealed_by": "The Repealing and Amending Act, 2016 (23 of 2016)",
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1957-17.json",
+  "total_sections": 7,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Life Insurance Corporation (Amendment) Act, 1956."
+    },
+    {
+      "section_number": "2",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 11.] Rep. by the Repealing and Amending Act (58 of 1960), s. 2 and the First Schedule (w.e.f. 26-12-1960)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 43.] Rep. by the s. 2 and the First Schedule, ibid. (w.e.f. 26-12-1986)."
+    },
+    {
+      "section_number": "4",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Substitution of new section for section 45.] Rep. by the s. 2 and the First Schedule, ibid. (w.e.f. 26-12-1986)."
+    },
+    {
+      "section_number": "5",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 49.] Rep. by the s. 2 and the First Schedule, ibid. (w.e.f. 26-12-1986)."
+    },
+    {
+      "section_number": "6",
+      "section_title": "Validation of orders passed before commencement of Act altering remuneration, etc.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Any order altering the remuneration and the other terms and conditions of service of the employees referred to in sub-section (2) of section 11 of the principal Act made or purporting to have been made under that sub- section before the commencement of this Act by the Central Government for any of the purposes specified in that sub-section as amended by this Act, shall, notwithstanding anything contained in any judgment, decree or order of any court, be deemed to have been made under that sub-section as amended by this Act as if this Act were in force on the date on and from which the order was intended to take effect, and the order shall continue in force and have effect accordingly, unless and until superseded by anything done or action taken under the principal Act."
+    },
+    {
+      "section_number": "7",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Repeal.] Rep. by the Repealing and Amending Act (58 of 1960), s. 2 and the First Schedule (w.e.f. 26-12-1960)."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

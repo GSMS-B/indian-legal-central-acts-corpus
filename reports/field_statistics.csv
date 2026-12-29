@@ -1,0 +1,20 @@
+field,populated_or_present,total,missing_or_empty,fill_pct,notes
+act_id,917,917,0,100.00%,
+act_name,917,917,0,100.00%,
+year,917,917,0,100.00%,
+act_number,917,917,0,100.00%,
+enactment_date,917,917,0,100.00%,
+act_definition,913,917,4,99.56%,
+status,917,917,0,100.00%,
+repealed_by,134,917,783,14.61%,
+replaced_by,69,917,848,7.52%,
+text_source,917,917,0,100.00%,
+source_file,917,917,0,100.00%,
+total_sections (> 0),917,917,0,100.00%,"Sum = 40,679 sections"
+sections (non-empty list),917,917,0,100.00%,
+sections with chapters,468,917,449,51.04%,
+supplementary_material.footnotes (non-empty),726,917,191,79.17%,Key present on 100% ({} if empty)
+supplementary_material.schedules (non-empty),374,917,543,40.79%,Key present on 100% ({} if empty)
+supplementary_material.annexures (non-empty),3,917,914,0.33%,Key present on 100% ({} if empty)
+supplementary_material.appendices (non-empty),6,917,911,0.65%,Key present on 100% ({} if empty)
+supplementary_material.forms (non-empty),1,917,916,0.11%,Key present on 100% ({} if empty)

@@ -1,0 +1,79 @@
+{
+  "act_id": "1962-17",
+  "act_name": "THE AIR CORPORATIONS (AMENDMENT) ACT, 1962",
+  "year": 1962,
+  "act_number": "17",
+  "enactment_date": "1962-03-30",
+  "act_definition": "An Act further to amend the Air Corporations Act, 1953.",
+  "status": "repealed",
+  "repealed_by": "The Repealing and Amending Act, 2016 (23 of 2016)",
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1962-17.json",
+  "total_sections": 8,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Air Corporations (Amendment) Act, 1962."
+    },
+    {
+      "section_number": "2",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 18.] Rep. by the Repealing and Amending Act, 1974 (56 of 1974), s. 2 and the First Schedule (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 30.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "4",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 36.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "5",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 44.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "6",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 45.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "7",
+      "section_title": "Change of name of Act India International.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) With effect from such date as the Central Government may, by notification in the Official Gazette, specify, the Corporation established under section 3 of the principal Act known as “Air India International” shall be renamed as “Air India”.\n(2) The change of name of “Air India International” by sub-section (1) shall not affect any rights and obligations of that Corporation or render defective any legal proceedings by or against it, and any legal proceedings which might have been continued or commenced by or against that Corporation by its former name may be continued or commenced by or against it, by its new name."
+    },
+    {
+      "section_number": "8",
+      "section_title": "Dissolution of Air Transport Council.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "As from the commencement of this Act, the Air Transport Council constituted under section 30 of the principal Act and in existence at such commencement shall stand dissolved."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

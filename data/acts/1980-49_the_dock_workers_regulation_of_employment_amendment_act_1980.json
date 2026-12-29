@@ -1,0 +1,58 @@
+{
+  "act_id": "1980-49",
+  "act_name": "THE DOCK WORKERS (REGULATION OF EMPLOYMENT) AMENDMENT ACT, 1980",
+  "year": 1980,
+  "act_number": "49",
+  "enactment_date": "1980-11-29",
+  "act_definition": "An Act further to amend the Dock Workers (Regulation of Employment) Act, 1948.",
+  "status": "partly_repealed",
+  "repealed_by": "The Repealing and Amending Act, 1988 (19 of 1988)",
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "a1980-49.json",
+  "total_sections": 5,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Dock Workers (Regulation of Employment) Amendment Act, 1980."
+    },
+    {
+      "section_number": "2",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 3.] Rep. by the Repealing and Amending Act, 1988 (19 of 1988), s. 3 and the First Schedule (w.e.f. 31-3-1988)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Validation.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Every fund created or purporting to have been created and every provision with respect thereto made or purporting to have been made under the principal Act before the commencement of this Act shall, for all purposes, be deemed to be, and to have always been, as validly and effectively created or made as if the provisions of section 3 of the principal Act, as amended by this Act, had been in force at all material times and accordingly, notwithstanding any judgment, decree or order of any court,—\n(a) all contributions to any such fund received or collected before the commencement of this Act shall be deemed to be and shall be deemed always to have been as validly received or collected as if the provisions of section 3 of the principal Act, as amended by this Act, were in force at all material times;\n(b) no suit or other proceeding shall be maintained or continued in any court for the refund of, and no enforcement shall be made by any court of any decree or order directing the refund of, any such contribution which had been received or collected and which would have been validly received or collected if the provisions of section 3 of the principal Act, as amended by this Act, had been in force at all material times;\n(c) recoveries shall be made of all contributions to any such funds which have not been received or collected but which would have been received or collected if the provisions of section 3 of the principal Act, as amended by this Act, had been in force at all material times.\nExplanation.—For the removal of doubts it is hereby declared that no act or omission on the part of any person, before the commencement of this Act, shall be punishable as an offence which would not have been so punishable if this Act had not come into force."
+    },
+    {
+      "section_number": "4",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 8.] Rep. by the Repealing and Amending Act, 1988 (19 of 1988), s. 3 and the First Schedule (w.e.f. 31-3-1988)."
+    },
+    {
+      "section_number": "5",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Insertion of new section 8A.] Rep. by s. 3 and the First Schedule, ibid. (w.e.f. 31-3-1988)."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

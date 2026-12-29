@@ -1,0 +1,45 @@
+{
+  "act_id": "2025-15",
+  "act_name": "Mussalman Wakf (Repeal) Act",
+  "year": 2025,
+  "act_number": "15",
+  "enactment_date": "2025-04-05",
+  "act_definition": "An Act to repeal the Mussalman Wakf Act, 1923.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "India Code",
+  "source_file": "mussalman_wakf_repeal_act_2025.json",
+  "total_sections": 2,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and commencement",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Mussalman Wakf (Repeal)\nAct, 2025.\n(2) It shall come into force on such date1 as the Central Government may, by notification in the\nOfficial Gazette, appoint."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Repeal of Act 42 of 1923",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) The Mussalman Wakf Act, 1923 is hereby repealed.\n(2) The repeal by this Act shall not affect the previous operation of the Act so repealed or anything\nduly done or suffered thereunder, or any obligation or liability accrued or incurred under the Act so\nrepealed, or any legal proceeding or remedy in respect of any such obligation or liability, as aforesaid,\nand any such legal proceeding or remedy may be continued or enforced as if this Act had not been\npassed."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {
+      "Schedule": {
+        "source_pdf": "mussalman_wakf_repeal_act_2025.pdf",
+        "has_schedule": false,
+        "schedule_start_page": null,
+        "text": "1. Short title and commencement.—(1) This Act may be called the Mussalman Wakf (Repeal)\nAct, 2025.\n(2) It shall come into force on such date1 as the Central Government may, by notification in the\nOfficial Gazette, appoint.\n2. Repeal of Act 42 of 1923.—(1) The Mussalman Wakf Act, 1923 is hereby repealed.\n(2) The repeal by this Act shall not affect the previous operation of the Act so repealed or anything\nduly done or suffered thereunder, or any obligation or liability accrued or incurred under the Act so\nrepealed, or any legal proceeding or remedy in respect of any such obligation or liability, as aforesaid,\nand any such legal proceeding or remedy may be continued or enforced as if this Act had not been\npassed.\nSTATEMENT OF OBJECTS AND REASONS\nThe Mussalman Wakf Act, 1923, a colonial-era legislation, has become outdated and inadequate\nfor effective management of waqf property in modern India. It is proposed to repeal the said Act to\nensure uniformity, transparency, and accountability in administration and management of waqf\nproperties through the Waqf Act, 1995. This repeal will eliminate inconsistencies and ambiguities\nresulting from the continued existence of this redundant Act.\n2. The Bill seeks to achieve the above objectives.\nKIREN RIJIJU.\nNEW DELHI;\nThe 6th August, 2024.",
+        "tables": []
+      }
+    },
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

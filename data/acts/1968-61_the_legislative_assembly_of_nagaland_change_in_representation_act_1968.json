@@ -1,0 +1,58 @@
+{
+  "act_id": "1968-61",
+  "act_name": "THE LEGISLATIVE ASSEMBLY OF NAGALAND (CHANGE IN REPRESENTATION) ACT, 1968",
+  "year": 1968,
+  "act_number": "61",
+  "enactment_date": "1968-12-31",
+  "act_definition": "An Act to provide for a change in representation in the Legislative Assembly of Nagaland and for that purpose to make consequential amendments in the State of Nagaland Act, 1962 and the Representation of the People Act, 1950.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1968-61.json",
+  "total_sections": 5,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Legislative Assembly of Nagaland (Change in Representation) Act, 1968."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Change in representation in the Legislative Assembly of Nagaland.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "For the period referred to in clause (2) of article 371A of the Constitution, the total number of seats allotted to the Legislative Assembly of Nagaland shall be increased from forty-six to fifty-two, of which—\n(a) the seats allotted to the Tuensang district shall be increased from six to twelve and shall be filled by persons chosen by the members of the regional council, referred to in that article, from amongst themselves in such manner as the Governor of Nagaland, after consulting that council may, by notification in the Official Gazette, specify, and\n(b) the remaining forty seats shall be filled by persons chosen by direct elections from assembly constituencies in the rest of the State of Nagaland."
+    },
+    {
+      "section_number": "3",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of Act 27of 1962.] Rep. by the Repealing and Amending Act, 1974 (56 of 1974), s. 2 and the First Schedule (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "4",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of Act 43 of 1950.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "5",
+      "section_title": "Saving as to present Legislative Assembly.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Nothing in this Act shall affect any representation in the present Legislative Assembly of Nagaland until its dissolution."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

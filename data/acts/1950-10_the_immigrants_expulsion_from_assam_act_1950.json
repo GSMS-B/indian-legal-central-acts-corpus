@@ -1,0 +1,77 @@
+{
+  "act_id": "1950-10",
+  "act_name": "THE IMMIGRANTS (EXPULSION FROM ASSAM) ACT, 1950",
+  "year": 1950,
+  "act_number": "10",
+  "enactment_date": "1950-03-01",
+  "act_definition": "An Act to provide for the expulsion of certain immigrants from Assam.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1950-10.json",
+  "total_sections": 7,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and extent.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Immigrants (Expulsion from Assam) Act, 1950.\n(2) It extends to the whole of India."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Power to order expulsion of certain immigrants.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "If the Central Government is of opinion that any person or class of persons, having been ordinarily resident in any place outside India, has or have, whether before or after the commencement of this Act, come into Assam and that the stay of such person or class of persons in Assam is detrimental to the interests of the general public of India or of any section thereof or of any Scheduled Tribe in Assam, the Central Government may by order—\n(a) direct such person or class of persons to remove himself or themselves from India or Assam within such time and by such route as may be specified in the order; and\n(b) give such further directions in regard to his or their removal from India or Assam as it may consider necessary or expedient:\nProvided that nothing in this section shall apply to any person who on account of civil disturbances or the fear of such disturbances in any area now forming part of Pakistan has been displaced from or has left his place of residence in such area and who has been subsequently residing in Assam."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Delegation of power.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The Central Government may, by notification in the Official Gazette, direct that the powers and duties conferred or imposed on it by section 2 shall, subject to such conditions, if any, as may be specified in the notification, be exercised or discharged also by—\n(a) any officer subordinate to the Central Government;\n(b) the 1[ 2[Government of Assam, Meghalaya] or Nagaland] any officer subordinate to that Government."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Power to give effect to orders, etc.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Any authority empowered by or in pursuance of the provisions of this Act to exercise any power may, in addition to any other action expressly provided for in this Act, take or cause to be taken such steps, and use or cause to be used such force, as may in its opinion be reasonably necessary for the effective exercise of such power."
+    },
+    {
+      "section_number": "5",
+      "section_title": "Penalties.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Any person who—\n(a) contravenes or attempts to contravene or abets the contravention of any order made under section 2, or\n(b) fails to comply with any direction given by any such order, or\n(c) harbours any person who has contravened any order made under section 2 or has failed to comply with any direction given by any such order,\nshall be punishable with imprisonment which may extend to three years and shall also be liable to fine."
+    },
+    {
+      "section_number": "6",
+      "section_title": "Protection to persons acting under this Act.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done under this Act."
+    },
+    {
+      "section_number": "7",
+      "section_title": "[Repealed.]",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Repeal and saving.]—Rep. by the Repealing and Amending Act, 1957 (36 of 1957), s. 2 and Schedule."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1.  Subs.  by  the  State  of  Nagaland  (Adaptation  of  Laws  on  Union  Subjects)  Order,  1965,  for  “Government  of  Assam”(w.e.f. 1-12-1963).",
+        "1": "2. Subs. by the North-Eastern Areas (Reorganisation) (Adaptation of Laws on Union Subjects) Order, 1974, for “Government ofAssam” (w.e.f. 21-1-1972)."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

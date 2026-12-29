@@ -1,0 +1,44 @@
+{
+  "act_id": "1969-16",
+  "act_name": "THE PRESIDENT (DISCHARGE OF FUNCTIONS) ACT, 1969",
+  "year": 1969,
+  "act_number": "16",
+  "enactment_date": "1969-05-28",
+  "act_definition": "An Act to provide for the discharge of the functions of the President in certain contingencies.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1969-16.json",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the President (Discharge of Functions) Act, 1969."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Definitions.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In this Act “President”, “Vice-President” and “Second Schedule” shall mean the President of India, the Vice-President of India and the Second Schedule to the Constitution respectively."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Discharge of President’s functions in certain contingencies.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) In the event of the occurrence of vacancies in the offices of both the President and the Vice-President, by reason in each case of death, resignation or removal, or otherwise, the Chief Justice of India or, in his absence, the seniormost Judge of the Supreme Court of India available shall discharge the functions of the President until a new President elected in accordance with the provisions of the Constitution to fill the vacancy in the office of the President enters upon his office or a new Vice-President so elected begins to act as President under article 65 of the Constitution, whichever is earlier.\n(2) When the Vice-President, while discharging the functions of the President, dies, resigns, or is removed or otherwise ceases to hold office, the Chief Justice of India or, in his absence, the seniormost Judge referred to in sub-section (1) shall discharge the said functions until the President resumes his duties or a new Vice-President is elected as aforesaid, whichever is earlier.\n(3) When the Vice-President,—\n(a) while acting as President, or\n(b) while discharging the functions of the President,\nis unable to discharge the functions of the President owing to absence, illness or any other cause, the Chief Justice of India or, in his absence, the seniormost Judge referred to in sub-section (1) shall discharge the said functions—\n(i) in the case referred to in clause (a), until a new President elected as aforesaid enters upon his office or until the Vice-President acting as President resumes his duties, whichever is earlier;\n(ii) in the case referred to in clause (b), until the President resumes his duties, or the Vice-President resumes his duties, whichever is earlier.\n(4) The person discharging the functions of the President under this section shall, during, and in respect of, the period while he is so discharging the said functions, have all the powers and immunities of the President and be entitled to such emoluments, allowances and privileges as may be determined by Parliament by law and, until provision in that behalf is so made, such emoluments, allowances and privileges as are specified in the Second Schedule."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

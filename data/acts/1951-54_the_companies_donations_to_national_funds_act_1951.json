@@ -1,0 +1,55 @@
+{
+  "act_id": "1951-54",
+  "act_name": "THE COMPANIES (DONATIONS TO NATIONAL FUNDS) ACT, 1951",
+  "year": 1951,
+  "act_number": "54",
+  "enactment_date": "1951-10-17",
+  "act_definition": "An Act to enable companies to make donations to National funds.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "a1951__54.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and extent.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Companies (Donations to National Funds) Act, 1951.\n(2) It extends to the whole of India except the State of Jammu and Kashmir*."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Definitions.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In this Act,—\n(a) “company” means a company as defined in section 2 of the companies Act, and includes a company deemed to be incorporated and registered under that Act by virtue of section 2B thereof;\n(b) “the Companies Act” means the Indian Companies Act, 1913 (7 of 1913)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Power of companies to make donations to certain National Funds.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Any company may, notwithstanding anything contained in the companies Act or in any other law for the time being in force regulating the affairs thereof, and notwithstanding that the memorandum or articles of association of the company do not enable it so to do, by an extraordinary resolution passed in accordance with the provisions contained in section 81 of the Companies Act, authorise the making of donations to the Gandhi National Memorial Fund or the Sardar Vallabhbhai National Memorial Fund, or to any other Fund established for a Charitable purpose which by reason of its national importance has been approved by the Central Government for the purposes of this section."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Repeal of Act 35 of 1948.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": ""
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. Extended to the Union territory of Pondicherry by Act 26 of 1968, s. 3 and Schedule.*. Vide notification No. S.O. 3912(E), dated 30th October, 2019, this Act is made applicable to the Union territory of Jammuand Kashmir and the Union territory of Ladakh."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

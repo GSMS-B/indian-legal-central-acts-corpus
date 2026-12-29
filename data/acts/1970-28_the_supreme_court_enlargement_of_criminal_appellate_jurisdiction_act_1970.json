@@ -1,0 +1,41 @@
+{
+  "act_id": "1970-28",
+  "act_name": "THE SUPREME COURT (ENLARGEMENT OF CRIMINAL APPELLATE JURISDICTION) ACT, 1970",
+  "year": 1970,
+  "act_number": "28",
+  "enactment_date": "1970-08-09",
+  "act_definition": "An Act to enlarge the appellate jurisdiction of the Supreme Court in regard to criminal matters.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1970-28.json",
+  "total_sections": 2,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and extent.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Supreme Court (Enlargement of Criminal Appellate Jurisdiction) Act, 1970.\n(2) It extends to the whole of India 1***."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Enlarged appellate jurisdiction of Supreme Court in regard to criminal matters.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Without prejudice to the powers conferred on the Supreme Court by clause (1) of article 134 of the Constitution, an appeal shall lie to the Supreme Court from any judgment, final order or sentence in a criminal proceeding of a High Court in the territory of India if the High Court—\n(a) has on appeal reversed an order of acquittal of an accused person and sentenced him to imprisonment for life or to imprisonment for a period of not less than ten years;\n(b) has withdrawn for trial before itself any case from any court subordinate to its authority and has in such trial convicted the accused person and sentenced him to imprisonment for life or to imprisonment for a period of not less than ten years."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. The words “except the State of Jammu and Kashmir” omitted by Act 37 of 1972, s. 2 (w.e.f. 20-8-1972)."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

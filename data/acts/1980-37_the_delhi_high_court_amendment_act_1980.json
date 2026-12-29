@@ -1,0 +1,55 @@
+{
+  "act_id": "1980-37",
+  "act_name": "THE DELHI HIGH COURT (AMENDMENT) ACT, 1980",
+  "year": 1980,
+  "act_number": "37",
+  "enactment_date": "1980-07-02",
+  "act_definition": "An Act further to amend the Delhi High Court Act, 1966.",
+  "status": "partly_repealed",
+  "repealed_by": "The Repealing and Amending Act, 1988 (19 of 1988)",
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1980-37.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and commencement.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Delhi High Court (Amendment) Act, 1980.\n(2) It shall come into force on such date1 as the Central Government may, by notification in the Official Gazette, appoint."
+    },
+    {
+      "section_number": "2",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 5.] Rep. by Repealing and Amending Act (19 of 1988), s. 2 and the First Schedule (w.e.f. 31-3-1988)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of Punjab Act VI of 1918, as in force in the Union territory of Delhi.] Rep. by s. 2 and the First Schedule (w.e.f 31-3-1988)."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Power of Chief Justice to transfer pending suits and proceedings to subordinate courts.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The Chief Justice of the High Court of Delhi may transfer any suit or other proceedings which is or are pending in the High Court immediately before the commencement of this Act and in which no witnesses have been examined before such commencement to such subordinate court in the Union territory of Delhi as would have jurisdiction to entertain such suit or proceedings had such suit or proceedings been instituted or filed for the first time after such commencement."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. 1st October, 1980, vide notification No. G.S.R. 522(E), dated 6th September, 1980, see Gazette of India, Extraordinary, Part II,sec. 3(i)."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

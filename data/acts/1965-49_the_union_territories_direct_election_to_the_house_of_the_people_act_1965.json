@@ -1,0 +1,69 @@
+{
+  "act_id": "1965-49",
+  "act_name": "THE UNION TERRITORIES (DIRECT ELECTION TO THE HOUSE OF THE PEOPLE) ACT, 1965",
+  "year": 1965,
+  "act_number": "49",
+  "enactment_date": "1965-12-22",
+  "act_definition": "An Act to provide for direct election in certain Union territories for filling the seats allotted to them in the House of the People and for matters connected therewith.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1965-49.json",
+  "total_sections": 6,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Union Territories (Direct Election to the House of the People) Act, 1965."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Definitions.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In this Act—\n(a) “parliamentary constituency” has the same meaning as in the Representation of the People Act, 1950 (43 of 1950);\n(b) “sitting member” means a person who immediately before the commencement of this Act is a member of the House of the People;\n(c) “Union territory” means any of the Union territories of the Andaman and Nicobar Islands, 1[Lakshadweep] and Dadra and Nagar Haveli."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Direct election to fill the seats in the House of the People allotted to certain Union territories.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "At the next general election to the House of the People and thereafter, the seats allotted under section 3 of the Representation of the People Act, 1950 (43 of 1950) to the Union territories in the House of the People shall be seats to be filled by persons chosen by direct election and for that purpose each Union territory shall form one parliamentary constituency."
+    },
+    {
+      "section_number": "4",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of Act 43 of 1950.] Rep. by the Repealing and Amending Act, 1974 (56 of 1974), s. 2 and the First Schedule (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "5",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of Act 43 of 1951.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 20-12-1974)."
+    },
+    {
+      "section_number": "6",
+      "section_title": "Provision as to sitting member.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The sitting member representing each Union territory shall continue to represent that Union territory until the dissolution of the present House of the People and if before such dissolution the seat allotted to a Union territory in the House of the People becomes vacant it shall be filled by a person nominated by the President and that person shall represent the Union territory in the present House of the People until its dissolution."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. Subs. by the Laccadive, Minicoy and Aminidivi Islands (Alteration of Name) Adaptation of Laws Order, 1974          (w.e.f. 1-11-1973)."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

@@ -1,0 +1,53 @@
+act_id,section_number,gate,severity,code,evidence_snippet
+1838-19,,G4,WARN,MISSING_ACT_DEFINITION,
+1870-7,,G4,WARN,MISSING_ACT_DEFINITION,
+1872-9,,G4,FAIL,TRUNCATED_SECTION_TITLE,1 secs
+1873-5,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1874-3,,G4,WARN,ACT_DEF_TRUNCATED_UPSTREAM,"AS by the Indian Succession Act, 18652 (10 of 1865), section"
+1880-1,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1882-2,46,G2,WARN,UPSTREAM_EMPTY_BODY,Trustee cannot renounce after acceptance.
+1885-13,19B,G2,WARN,UPSTREAM_EMPTY_BODY,Power to confer upon licensee powers of telegraph authority under this Part.
+1887-12,38,G2,FAIL,EMPTY_BODY,Judges not to try suits in which they are interested.
+1917-1,19O,G2,WARN,UPSTREAM_EMPTY_BODY,Cancellation of registration.
+1917-1,,G4,WARN,MISSING_ACT_DEFINITION,
+1925-39,,G2,FAIL,INT_SECTION_GAP,"missing=[52, 391]"
+1934-2,,G2,FAIL,INT_SECTION_GAP,missing=[41]
+1937-1,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1940-23,,G6,FAIL,ZENODO_SEC_COUNT_DRIFT,"out=90, raw=89"
+1948-16,,G6,FAIL,ZENODO_SEC_COUNT_DRIFT,"out=66, raw=65"
+1951-43,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1951-54,4,G2,WARN,UPSTREAM_EMPTY_BODY,Repeal of Act 35 of 1948.
+1952-31,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1956-102,,G6,FAIL,ZENODO_SEC_COUNT_DRIFT,"out=43, raw=37"
+1956-61,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1957-23,,G4,WARN,MISSING_ACT_DEFINITION,
+1957-27,,G6,FAIL,ZENODO_SEC_COUNT_DRIFT,"out=140, raw=139"
+1957-62,,G6,FAIL,ZENODO_SEC_COUNT_DRIFT,"out=194, raw=189"
+1957-66,7-I,G2,WARN,UPSTREAM_EMPTY_BODY,Jurisdiction of civil courts barred.
+1958-24,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1960-10,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1961-43,,G4,FAIL,CHAPTER_HEADER_IN_TEXT,1 secs
+1961-43,,G4,FAIL,STALE_CHAPTER_NUMBER,1 secs
+1961-43,,G6,WARN,ZENODO_LOW_WORD_COV,2 secs <90% raw words
+1961-53,,G6,FAIL,ZENODO_SEC_COUNT_DRIFT,"out=34, raw=33"
+1968-25,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1968-3,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1968-34,,G6,FAIL,ZENODO_SEC_COUNT_DRIFT,"out=33, raw=31"
+1968-47,121A,G2,WARN,UPSTREAM_EMPTY_BODY,Period of custody undergone by a person to be set-off against the imprisonment.
+1970-39,,G2,FAIL,INT_SECTION_GAP,"missing=[95, 96, 97, 98]"
+1972-18,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1976-13,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1978-34,72,G2,WARN,UPSTREAM_EMPTY_BODY,"References to Judicial Magistrate of the first class in sections 108, 109 and 110 of the Code of Criminal Procedure, 1973 not to be construe"
+1981-14,,G2,FAIL,INT_SECTION_GAP,"missing=[40, 41]"
+1983-48,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1984-61,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1985-72,3,G2,WARN,UPSTREAM_EMPTY_BODY,Amendment of section 37.
+1987-53,,G6,FAIL,ZENODO_SEC_COUNT_DRIFT,"out=100, raw=99"
+1989-39,51A,G2,WARN,UPSTREAM_EMPTY_BODY,Power to make rules by Central Government.
+1989-39,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1990-21,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+1997-24,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+2013-30,,G4,FAIL,CHAPTER_HEADER_IN_TEXT,1 secs
+2014-1,,G6,WARN,ZENODO_LOW_WORD_COV,1 secs <90% raw words
+2016-17,,G6,FAIL,ZENODO_SEC_COUNT_DRIFT,"out=5, raw=3"
+2016-31,,G2,FAIL,INT_SECTION_GAP,"missing=[55, 56, 57, 58]"

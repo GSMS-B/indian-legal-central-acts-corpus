@@ -1,0 +1,56 @@
+{
+  "act_id": "1875-9",
+  "act_name": "THE MAJORITY ACT, 1875",
+  "year": 1875,
+  "act_number": "9",
+  "enactment_date": "1875-03-02",
+  "act_definition": "An Act to amend the law respecting the age of majority.\nPreamble. — Whereas, in the case of persons domiciled in 2[India] it is expedient 3[to specify the age of majority];",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1875-9.json",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the 4*** Majority Act, 1875.\nLocal extent. — 5[It extends to the whole of India 6[except the State of Jammu and Kashmir]].\nCommencement and operation. —and it shall come into force and have effect only on the expiration of three months from the passing thereof."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Saving.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Nothing herein contained shall affect: —\n(a) the capacity of any persons to act in the following matters (namely), —marriage, dower, divorce and adoption;\n(b) the religion or religious rites and usages of any class of 7[citizens of India]; or\n(c) the capacity of any person who before this Act comes into force has attained majority under the law applicable to him."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Age of majority of persons domiciled in India.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) Every person domiciled in India shall attain the age of majority on his completing the age of eighteen years and not before.\n(2) In computing the age of any person, the day on which he was born is to be included as a whole day and he shall be deemed to have attained majority at the beginning of the eighteenth anniversary of that day.]\nIllustrations\n(a) Z is born in 2[India] on the first day of January, 1850, and has 9[an Indian domicile]. A guardian of his person is appointed by a Court of Justice. Z attains majority at the first moment of the first day of January, 1871.\n(b) Z is born in 2[lndia] on the twenty-ninth day of February 1852, and has 10[an Indian domicile]. A guardian of his property is appointed by a Court of Justice. Z attains majority at the first moment of the twenty- eighth day of February, 1873.\n(c) Z is born on the first day of January, 1850. He acquires a domicile in 2[India]. No guardian is appointed of his person or property of any Court of Justice, nor is he under the jurisdiction of any Court of Wards. Z attains majority at the first moment of the day of January, 1868."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. This Act has been extended to Dadra and Nagar Haveli by Reg. 6 of 1963, s. 2 and  the First Schedule, and the whole ofthe Union territory of Lakshadweep by Reg. 8 of 1965, s. 3 and Schedule.This Act has been extended to Pondicherry by Act 26 of 1968, subject to the following modification:In section 1 at the end, insert:—“Provided that nothing contained in this Act shall apply to the Renoncants of the Union territory of Pondicherry.”.",
+        "1": "2. Subs. by Act 3 of 1951, s. 3 and the Schedule, for “Part A States and Part C States”.",
+        "2": "3. Subs. by Act 33 of 1999, s. 2, for “to prolong the period of nonage, and to attain more uniformity and certainty respectingthe age of majority that now exists” (w.e.f. 16-12-1999).",
+        "3": "4. The word “Indian” omitted by s. 3, ibid (w.e.f. 16-12-1999).",
+        "4": "5. Subs. by the A.O. 1950, for the original para.",
+        "5": "6. Subs. by Act 3 of 1951, s. 3 and the Schedule for “except Part B States”.",
+        "6": "7. Subs. by A.O. 1950, for “His Majesty’s subject in India.”",
+        "7": "8. Subs. by Act 33 of 1999, s. 4, for sections 3 and 4 (w.e.f. 16-12-1999).",
+        "8": "9. Subs. by Act 3 of 1951 s. 3 and the Schedule ibid., for “a Part A State or a Part C State”.10. Subs. by s. 3 and the Schedule ibid., for “a domicile in a Part A State or a Part C State”."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

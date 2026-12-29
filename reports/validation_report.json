@@ -1,0 +1,167 @@
+{
+  "version": "2.3.1",
+  "total_acts": 917,
+  "total_sections": 40679,
+  "total_mappings": 2629,
+  "mapping_counts": {
+    "bns_to_ipc": 544,
+    "ipc_to_bns": 569,
+    "bnss_to_crpc": 583,
+    "crpc_to_bnss": 557,
+    "bsa_to_iea": 186,
+    "iea_to_bsa": 190
+  },
+  "zenodo_raw_sections": 35864,
+  "zenodo_flattened_sections": 35864,
+  "zenodo_sections_dropped": 0,
+  "overlaps_resolved": 91,
+  "exact_title_same_year_collisions": 0,
+  "duplicate_act_section_pairs": 0,
+  "schema_key_mismatches": 0,
+  "section_key_mismatches": 0,
+  "supp_key_mismatches": 0,
+  "total_sections_mismatches": 0,
+  "empty_section_text_total": 97,
+  "empty_section_text_repealed_omitted_stubs": 87,
+  "empty_section_text_non_stub": 10,
+  "empty_section_text_non_stub_by_act": {
+    "1882-2": 1,
+    "1885-13": 1,
+    "1887-12": 1,
+    "1917-1": 1,
+    "1951-54": 1,
+    "1957-66": 1,
+    "1968-47": 1,
+    "1978-34": 1,
+    "1985-72": 1,
+    "1989-39": 1
+  },
+  "empty_section_number": 0,
+  "empty_section_title": 0,
+  "context_prefix_leaks": 0,
+  "invalid_enactment_dates": 0,
+  "bom_files": 0,
+  "text_source_breakdown": {
+    "India Code": 142,
+    "Public web consolidation": 1,
+    "Zenodo 5088102": 774
+  },
+  "status_breakdown": {
+    "constitutional": 1,
+    "in_force": 775,
+    "partly_repealed": 25,
+    "repealed": 37,
+    "replaced": 69,
+    "struck_down": 3,
+    "unverified": 7
+  },
+  "status_review_count": 7,
+  "overlaps_kept_modern_lt_zenodo": [
+    {
+      "act_id": "1970-39",
+      "modern_file": "patents_act_1970.json",
+      "modern_sections": 175,
+      "zenodo_file": "a1970-39.json",
+      "zenodo_sections": 177,
+      "winner": "modern",
+      "reason": "modern_newer_post2020_check_glued(mod=175,zen=177)"
+    }
+  ],
+  "known_upstream_caveats": [
+    "1961-43 (Income-tax Act, 1961 — HYBRID BACKFILL): preserves Zenodo a1961-43.json metadata skeleton (all 884 rows, 805 footnotes, 14 schedules) and text_source='Zenodo 5088102'. s.86–298 backfilled from Finance Act, 2019 India Code PDF (Act 7 of 2019; s.83–85 replaced with '[Omitted.]', s.80VVA & s.85A–C remain empty '[Omitted.].' stubs). s.10 (126,656 chars) & s.14 (334 chars) restored from 2019 PDF in v2.2.1; 44 trailing banners & 3 non-stub leading numbers (144A, 249, 269I) cleaned. Tonnage Tax sections ['115V-I', '115V-O'] absent from Zenodo's skeleton were intentionally not appended. Post-2019 insertions (e.g., s.115BAC from Finance Act 2020) are absent from both sources.",
+    "10 single non-stub sections across 10 Zenodo Acts have empty paragraphs ({}) in raw Zenodo (including 1887-12 s.38 — renumbered from s.88 in v2.3 — and 1951-54 s.4 'Repeal of Act 35 of 1948.').",
+    "1874-3 (Married Women's Property Act, 1874): upstream Zenodo Act Definition ends mid-sentence at 'section'.",
+    "4 Acts have act_definition=null (missing in raw Zenodo): 1838-19, 1870-7, 1917-1, 1957-23.",
+    "1958-44 (Merchant Shipping Act, 1958) s.436: 4-column penalty table is flattened into linear text in upstream Zenodo.",
+    "1959-46 (GSC Act) & 1968-23 (PPF Act) list 'The Government Savings Promotion Act, 1873 (5 of 1873)' as replaced_by: legally accurate (Finance Act 2018 merged them into the renamed 1873 Act).",
+    "1952-38 (Delhi and Ajmer Rent Control Act, 1952) is marked 'repealed' (phased territorial repeal across 3 Acts) with replaced_by=null.",
+    "1962-56 (State-Associated Banks (Misc. Provisions) Act, 1962): kept 'repealed' per Repealing and Amending Act, 2016 (23 of 2016), though also listed on current lists.",
+    "Struck-down Acts (3): 1983-39 (IMDT Act, 1983), 2005-49 (National Tax Tribunal Act, 2005 — added in v2.3), and 2014-40 (NJAC Act, 2014), each with exact Supreme Court Constitution Bench citations.",
+    "Pending Gazette commencement / external-review notes (left unchanged pending primary Gazette verification): 2006-22, 2007-43, 2009-24, 2009-40, 2011-5 (marked 'Spent' on official lists; corpus uses 7-value enum without 'spent'); 1885-13, 1933-17, 2002-33, 2026-23, 1952-19 (commencement notification edge cases); 2023-22 (DPDP staged commencement); 1995-43 (Waqf Act text is 2020 Zenodo snapshot prior to 2025 amendment).",
+    "INT_SECTION_GAP checks: confirmed absent from both TOC and body of source India Code PDFs (no parser drops) for 1925-39 (s.52, s.391), 1934-2 (s.41), 1970-39 (s.95–98), and 1981-14 (s.40–41); for 2016-31 (IBC), s.55–58 (Chapter IV) were omitted by the Insolvency and Bankruptcy Code (Amendment) Act, 2026 (6 of 2026), s. 39 (w.e.f. 26.05.2026, p.78 of insolvency_bankruptcy_code_2016.pdf).",
+    "Preserved design choices: 424 sections retain State amendments inline (not silently dropped); 7,000+ footnote bracket markers like '1[...' remain linked to supplementary_material.footnotes; sections.jsonl mirrors parent Act status."
+  ],
+  "cumulative_patch_log": {
+    "v1_1": {
+      "empty_fallback_exposed": 701,
+      "act_def_fixed": 4,
+      "schedule_blobs_split": 4,
+      "date_year_fixed": 3,
+      "titles_fixed": 11,
+      "chapter_typos_fixed": 80,
+      "stray_lead_fixed": 11,
+      "repeal_text_norm": 7,
+      "statutory_status_fixed": 3,
+      "files_renamed": 8
+    },
+    "v2_0": {
+      "chapter_nums_normalized": 17104,
+      "lead_headings_stripped": 8961,
+      "reparse_fn_added": 1056,
+      "reparse_fn_deduped": 1401,
+      "acts_reparsed_swapped": 11,
+      "mod_fn_secs_cleaned": 850,
+      "mod_fn_lines_added": 1584,
+      "mod_fn_lines_deduped": 1766,
+      "ch_banner_stripped": 821,
+      "titles_recovered": 114,
+      "act_def_ocr_fixed": 2,
+      "ita_2025_fixes": 4
+    },
+    "v2_1": {
+      "u2015_and_lead_headings_stripped": 245,
+      "sections_recovered": 13,
+      "space_gaps_collapsed": 11,
+      "trailing_chapter_blocks_stripped": 34,
+      "status_39_applied": 39,
+      "dup_repealed_tails_stripped": 7,
+      "rbi_s61_schedule_split": 1
+    },
+    "v2_1_1": {
+      "recovered_deduped_and_split": 13,
+      "rbi_s61_title_cleaned": 1,
+      "njac_2014_struck_down": 1,
+      "ita_2025_s2_s3_fixed": 1,
+      "ita_2025_s4_tail_trimmed": 1
+    },
+    "v2_2": {
+      "bloated_sched_titles_trimmed": 19,
+      "chapter_headers_stripped": 21,
+      "section_titles_fixed": 6,
+      "chapter_titles_fixed": 84,
+      "wrinkles_fixed": 4,
+      "it_act_1961_sections_filled": 604,
+      "it_act_1961_embedded_splits": 8,
+      "it_act_1961_s83_85_fixed": 3,
+      "trunc_word_re_tightened": 1
+    },
+    "v2_2_1": {
+      "it_act_1961_s10_s14_restored": 2,
+      "it_act_1961_s10_chars_added": 29023,
+      "it_act_1961_s14_chars_added": 151,
+      "it_act_1961_trailing_ch_banners_trimmed": 4,
+      "it_act_1961_trailing_sub_banners_trimmed": 40,
+      "it_act_1961_non_stub_lead_nums_stripped": 3
+    },
+    "v2_3": {
+      "merged_sections_split_out": 43,
+      "merged_hosts_cleaned": 29,
+      "constitution_art393_fixed": 1,
+      "dup_tail_stripped": 3,
+      "s1887_88_renumbered_to_38": 1,
+      "schedules_moved_from_text": 6,
+      "sor_blocks_stripped": 6,
+      "missed_footnotes_moved": 10,
+      "it25_titles_fixed": 25,
+      "it25_s407_408_fixed": 1,
+      "encoding_glyphs_fixed": 13,
+      "insurance_1938_lone_pg_nums_stripped": 63,
+      "part_banners_stripped": 47,
+      "statuses_fixed": 3
+    },
+    "v2_3_1": {
+      "bnss_s58_restored_from_pdf": 1,
+      "fused_heading_prefixes_stripped": 3
+    }
+  }
+}

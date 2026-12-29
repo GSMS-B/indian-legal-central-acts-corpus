@@ -1,0 +1,55 @@
+{
+  "act_id": "1954-18",
+  "act_name": "THE LUSHAI HILLS DISTRICT (CHANGE OF NAME) ACT, 1954",
+  "year": 1954,
+  "act_number": "18",
+  "enactment_date": "1954-04-29",
+  "act_definition": "An Act to change the name of the Lushai Hills District.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1954-18.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and commencement.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Lushai Hills District (Change of Name) Act, 1954.\n(2) It shall come into force on such date1 as the Central Government may, by notification in the Official Gazette, appoint."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Lushai Hills District to be known as Mizo District.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The tribal area in Assam now known as the Lushai Hills District shall, as from the commencement of this Act, be known as the Mizo District."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Amendment of the Sixth Schedule to the Constitution.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In the Sixth Schedule to the Constitution , in paragraph 20,—\n(a) after sub-paragraph (2), the following sub-paragraph shall be inserted namely:—\n“(2A) The Mizo District shall comprise the area which at the commencement of this Constitution was known as the Lushai Hills District.”;\n(b) in sub-paragraph (3), after the words “United Khasi Jaintia Hills District” the words “and the Mizo District” shall be inserted; and\n(c) in Part A of the table, for the words “The Lushai Hills District”, the words “The Mizo District” shall be substituted."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Reference to Lushai Hills District to be construed as reference to Mizo District.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Any reference to the Lushai Hills District in any law, instrument or other document shall, unless the context otherwise requires, be construed as a reference to the Mizo District."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1.  1st  September,  1954,  vide  notification  No.  S.R.O.  2832  (E),  dated  1stSeptember,  1954,  see  Gazette  of  India,Extraordinary, Part II, sec. 3(i)."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

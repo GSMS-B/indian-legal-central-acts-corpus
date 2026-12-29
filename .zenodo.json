@@ -1,0 +1,82 @@
+{
+  "title": "Indian Legal: Central Acts Corpus (1838–2026)",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Bugatha, Ganasyam Mani Sankar"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Parashar, Sakshi",
+      "type": "DataCollector"
+    }
+  ],
+  "keywords": [
+    "Indian Law",
+    "Indian Central Acts",
+    "Legal NLP",
+    "Legal RAG",
+    "Statutory Reranking",
+    "Constitution of India",
+    "Bharatiya Nyaya Sanhita",
+    "BNS",
+    "BNSS",
+    "BSA",
+    "IPC",
+    "CrPC",
+    "IEA",
+    "India Code",
+    "Legislative Department",
+    "Income-tax Act 1961",
+    "Income-tax Act 2025",
+    "DPDP Act 2023",
+    "Labour Codes",
+    "Criminal Law Concordance",
+    "JSONL Dataset",
+    "GSMS-B"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.5088102",
+      "relation": "isDerivedFrom",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-json",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-pdf",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/spaces/GSMS-B/indian-legal-mcp",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://archive.org/details/indian-legal-knowledge-base-json",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Independently curated and maintained by Ganasyam Mani Sankar Bugatha (GSMS-B). No institutional or employer affiliation. Incorporates and cleans 774 Central Acts derived from Sakshi Parashar (2021), 'An annotated dataset of Central Acts enacted by the Indian Parliament for legal research', Zenodo, https://doi.org/10.5281/zenodo.5088102 (CC BY 4.0). Also uses four official Legislative Department (Ministry of Law and Justice, Government of India) status/registry PDFs: alphabetical_list_of_central_acts.pdf, chronological_list_of_central_acts.pdf, List_of_Repealed_Acts_1950-May2014.pdf, and List_of_Repealed_Laws_June2014-December2026.pdf. Not legal advice.",
+  "description": "<h2>Overview</h2>\n<p>The <strong>Indian Central Acts Unified Corpus (v2.3.1)</strong> is an open, machine-readable statutory dataset spanning <strong>1838–2026</strong>, designed for Legal NLP, Retrieval-Augmented Generation (RAG), bi-encoder and cross-encoder reranker training, LLM fine-tuning, and statutory analytics. It unifies <strong>917 unique Indian Central Acts</strong> (including the Constitution of India, 2026 edition), <strong>40,679 statutory sections</strong>, <strong>47,988 lossless sub-section-aware ML chunks</strong>, <strong>8,623 footnotes</strong> (across 726 Acts), <strong>769 schedules</strong> (across 374 Acts), and <strong>2,629 bidirectional criminal concordance mappings</strong> (IPC/BNS, CrPC/BNSS, IEA/BSA).</p>\n\n<h2>Package Structure</h2>\n<ul>\n<li><code>data/acts/</code>: 917 standalone Act JSON files (67.1 MB total) preserving full nested <code>supplementary_material</code> (<code>footnotes</code>, <code>schedules</code>, <code>annexures</code>, <code>appendices</code>, <code>forms</code>).</li>\n<li><code>data/acts.jsonl</code>: One metadata row per Act (917 rows) with verified 7-value legal status, source provenance, and supplementary counts.</li>\n<li><code>data/sections.jsonl</code>: Flat section-level table (40,679 rows, 54.2 MB) with zero duplicate <code>(act_id, section_number)</code> pairs.</li>\n<li><code>data/sections_chunked.jsonl</code>: Lossless sub-section-aware ML export (47,988 chunks, max 2,398 chars, 0 char loss) enriched inline with <code>text_source</code>, <code>text_as_of</code> (<code>2026</code>, <code>2020</code>, <code>2019-hybrid</code>, <code>pre-repeal</code>), and derived <code>section_status</code>.</li>\n<li><code>data/mappings.jsonl</code>: 2,629 audited bidirectional criminal law mappings (<code>bns_to_ipc</code>: 544, <code>ipc_to_bns</code>: 569, <code>bnss_to_crpc</code>: 583, <code>crpc_to_bnss</code>: 557, <code>bsa_to_iea</code>: 186, <code>iea_to_bsa</code>: 190).</li>\n<li><code>reports/</code>: <code>BUILD_REPORT.md</code>, <code>validation_report.json</code>, <code>field_statistics.csv</code>, <code>audit_ledger.jsonl</code>, and <code>audit_defects.csv</code>.</li>\n<li><code>scripts/</code>: <code>build_sections_chunked.py</code> (pass <code>--input data/sections.jsonl --acts data/acts.jsonl --output data/sections_chunked.jsonl</code>) and <code>verify_corpus_deep.py</code> (expects the original <code>annotatedCentralActs/</code> layout alongside it).</li>\n</ul>\n\n<h2>Attribution and Source Provenance</h2>\n<ul>\n<li><strong>Modern Core (142 India Code + 1 public web consolidation, 12,411 sections):</strong> 142 Acts parsed from official <strong>India Code</strong> / <strong>Gazette of India</strong> PDFs (including Constitution 2026 ed., BNS/BNSS/BSA 2023, Income-tax Act 2025, DPDP Act 2023, 4 Labour Codes, and 57 India Code Central Acts enacted 2020–2026), plus 1 public web consolidation (<code>1872-1</code> Indian Evidence Act, tagged <code>pre-repeal</code>). Criminal concordance tables derive from NCRB <em>Sankalan</em> transition tables.</li>\n<li><strong>Upstream Historical Backbone (774 Acts, 28,268 sections / 69.5% / 32,394 chunks):</strong> Comprises 773 pure ~2020 Acts (27,384 sections / 67.3% / 30,587 chunks) plus <code>1961-43</code> (884 sections / 2.2% / 1,807 chunks <code>2019-hybrid</code>), derived from <strong>Sakshi Parashar (2021)</strong>, <em>&ldquo;An annotated dataset of Central Acts enacted by the Indian Parliament for legal research&rdquo;</em>, Zenodo, <a href=\"https://doi.org/10.5281/zenodo.5088102\">https://doi.org/10.5281/zenodo.5088102</a> (Concept DOI: <a href=\"https://doi.org/10.5281/zenodo.5088101\">10.5281/zenodo.5088101</a>; CC BY 4.0; cited in Parashar et al., 2023, <em>CASRank</em>, DOI: <a href=\"https://doi.org/10.1007/s11042-023-15464-0\">10.1007/s11042-023-15464-0</a>). Normalized, deduplicated, audited, and repaired in this release (incl. splitting 43 missing merged sections, stripping embedded SORs/footnotes/duplicate tails, restoring Constitution Art. 393, and hybrid Finance Act 2019 India Code PDF backfill for the Income-tax Act, 1961).</li>\n<li><strong>Legislative Department Legal-Status PDFs (Ministry of Law and Justice, Government of India):</strong> <code>alphabetical_list_of_central_acts.pdf</code>, <code>chronological_list_of_central_acts.pdf</code>, <code>List_of_Repealed_Acts_1950-May2014.pdf</code>, and <code>List_of_Repealed_Laws_June2014-December2026.pdf</code>.</li>\n</ul>\n\n<h2>Legal Status Breakdown (917 Acts)</h2>\n<p><code>in_force</code>: 775 | <code>replaced</code>: 69 | <code>repealed</code>: 37 | <code>partly_repealed</code>: 25 | <code>unverified</code>: 7 | <code>struck_down</code>: 3 (IMDT 1983, NTT 2005, NJAC 2014) | <code>constitutional</code>: 1.</p>\n\n<h2>Known Limits and Usage Notice</h2>\n<ul>\n<li><strong>Temporal Snapshot:</strong> All 774 Zenodo-derived Acts represent 28,268 sections (69.5%) / 32,394 chunks: 773 pure ~2020 Acts (27,384 sections / 67.3% / 30,587 chunks) plus <code>1961-43</code> (884 sections / 2.2% / 1,807 chunks <code>2019-hybrid</code>). Always check <code>text_as_of</code> in <code>data/sections_chunked.jsonl</code>.</li>\n<li><strong>Scope:</strong> Covers 917 Central bare Acts; 80 listed Central Acts are outside scope (9 spent, 1 repealed, 70 active/other), and Rules/Regulations/Circulars/State Acts are not included.</li>\n<li><strong>ML Evaluation Note:</strong> Always split train/val/test by <code>act_id</code> (not randomly by section/chunk) because 958 cross-Act boilerplate paragraphs repeat identically across statutes.</li>\n<li><strong>Not Legal Advice:</strong> Released strictly for research, NLP/ML development, and engineering under CC BY 4.0. Verify active legal provisions against the certified Gazette of India.</li>\n</ul>"
+}

@@ -1,0 +1,181 @@
+{
+  "act_id": "1871-23",
+  "act_name": "THE PENSIONS’ ACT, 1871",
+  "year": 1871,
+  "act_number": "23",
+  "enactment_date": "1871-08-08",
+  "act_definition": "An Act to consolidate and amend the law relating to Pensions and Grants by Government of money or land-revenue.\nPreamble.—WHEREAS it is expedient to consolidate and amend the law relating to pensions and grants by Government of money or land-revenue",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1871-23.json",
+  "total_sections": 18,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "I",
+      "chapter_title": "PRELIMINARY",
+      "text": "This Act may be called the 1Pensions’ Act, 1871.\nExtent of Act.—2[In so far as it relates to Union pensions, it extends to the whole of India and in so far as it relates to other pensions, it extends] to 3[the whole of India except 4[theterritories which, immediately before the 1st November, 1956, were comprised in Part B States]].\n5* * * * *\n6* * * * * STATE AMENDMENT Karnataka In section 1, for the entry under the heading “Extent of Act”, the following entry shall be substituted, namely:- “It extends to the whole of the State of Karnataka.” [Vide Karnataka Act 23 of 1979, s. 4]"
+    },
+    {
+      "section_number": "2",
+      "section_title": "[Repealed.].",
+      "chapter_number": "I",
+      "chapter_title": "PRELIMINARY",
+      "text": "[Enactments repealed.Saving ofRules.] Rep. by the Repealing Act, 1938(1 of 1938), s. 2 and the Schedule."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Interpretation-Section.",
+      "chapter_number": "I",
+      "chapter_title": "PRELIMINARY",
+      "text": "In this Act, the expression “grant of money or land-revenue” includes anything payable on the part of Government in respect of any right, privilege, perquisite or office."
+    },
+    {
+      "section_number": "3A",
+      "section_title": "Definition.",
+      "chapter_number": "I",
+      "chapter_title": "PRELIMINARY",
+      "text": "The expression “the appropriate Government” means, in relation to 8 [Union] pensions, the Central Government, and in relation to other pensions, the State Government.]"
+    },
+    {
+      "section_number": "4",
+      "section_title": "Bar of suits relating to pensions.",
+      "chapter_number": "II",
+      "chapter_title": "RIGHTS TO PENSIONS",
+      "text": "Except as hereinafter provided no Civil Court shall entertain any suit relating to any pension or grant of money or land -revenue conferred or madeby the 9 [Government or by] any former Government, whatever may have been the consideration for any such pension or grant, and whatever may have been the nature of the payment, claim or right for which such pension or grant may have been substituted."
+    },
+    {
+      "section_number": "5",
+      "section_title": "Claims to be made to collector or authorised officer.",
+      "chapter_number": "II",
+      "chapter_title": "RIGHTS TO PENSIONS",
+      "text": "Any person having a claimrelating to any such pension or grant may prefer such claim to the Collector of the District orDeputy Commissioner or other officer authorized in this behalf by the 1 [appropriate Government], and such Collector, Deputy Commissioner or other officer shall dispose of such claim inaccordance with such rules as the Chief Revenue authority may, subject to the general control of the 1[appropriate Government], from time to time prescribe in this behalf.\nSTATE AMENDMENT\nKarnataka\nAmendment of section 5.-In section 5, of the words, “Any person having a claim”, the words “Save as otherwise provided in any law or any rule regulating payment of pension to persons appointed to public services and posts in connection with the affairs of the State, any person having a claim” shall be substituted and for the words “as the Chief Revenue Authority may, subject to the general control of the appropriate Government”, the words “as the appropriate Government may” shall be substituted;\n[Vide Karnataka Act 23 of 1979, s. 4]"
+    },
+    {
+      "section_number": "6",
+      "section_title": "Civil Court empowered to take cognizance of such claims.",
+      "chapter_number": "II",
+      "chapter_title": "RIGHTS TO PENSIONS",
+      "text": "A Civil Court, otherwise competent to try the same, shall take cognizance of any such claim upon receiving a certificate from such Collector, Deputy Commissioner or other officer authorised in that behalf that the case may be so tried, but shall not make any order or decree in any suit whatever by which the liability of Government to pay any such pension or grant as aforesaid is affected directly or indirectly."
+    },
+    {
+      "section_number": "7",
+      "section_title": "Pensions for lands held under grants in perpetuity.",
+      "chapter_number": "II",
+      "chapter_title": "RIGHTS TO PENSIONS",
+      "text": "Nothing in sections 4 and 6 applies to—\n(1) anyinam of the class referred to in section 1 of Madras Act No. IV of 18622;\n(2) pensions heretofore granted by Government in the territories respectively subject to the Lieutenant-Governors of Bengal and the North-Western Provinces, either wholly or in part as an indemnity for loss sustained by the resumption by a Native Government of lands held under sanads purporting to confer a right in perpetuity. Such pensions shall not be liable to resumption on the death of the recipient, but every such pension shall be capable of alienation and descent, and may be sued for and recovered in the same manner as any other property."
+    },
+    {
+      "section_number": "8",
+      "section_title": "Payment to be made by Collector or other authorised officer.",
+      "chapter_number": "III",
+      "chapter_title": "MODE OF PAYMENT",
+      "text": "All pensions or grants by Government of money or land-revenue shall be paid by the Collector or the Deputy Commissioner or other authorized officer, subject to such rules as may, from time to time, be prescribed by the Chief Controlling Revenue-authority.\nSTATE AMENDMENT\nKarnataka\nAmendment of section 8.-In section 8, for the words “All pensions or grants” the words “Save as otherwise provided in any law or any rule regulating grant and payment of pension to persons appointed to public services and posts in connection with the affairs of the State, all pensions or grants, shall be substituted and for the words “Chief Controlling Revenue Authority” the words “appropriate government” shall be substituted;\n[Vide Karnataka Act 23 of 1979, s. 4]"
+    },
+    {
+      "section_number": "9",
+      "section_title": "Saving of rights of grantees of land-revenue.",
+      "chapter_number": "III",
+      "chapter_title": "MODE OF PAYMENT",
+      "text": "Nothing in sections 4 and 8 shall affect the right of a grantee of land-revenue, whose claim to such grant is admitted by Government, to recover such revenue from the persons liable to pay the same under any law for the time being in force for the recovery of the rent of land."
+    },
+    {
+      "section_number": "10",
+      "section_title": "Commutation of pensions.",
+      "chapter_number": "III",
+      "chapter_title": "MODE OF PAYMENT",
+      "text": "The 1[appropriate Government] may, with the consent of the holder, order the whole or any part of his pension or grant of money or land-revenue to be commuted for a lump sum on such terms as may seem fit."
+    },
+    {
+      "section_number": "11",
+      "section_title": "Exemption of pension from attachment.",
+      "chapter_number": "IV",
+      "chapter_title": "MISCELLANEOUS",
+      "text": "No pension granted or continued by Government on political considerations, or on account of past services or present infirmities or as a compassionate allowance,\nand no money due or to become due on account of any such pension or allowance,\nshall be liable to seizure, attachment or sequestration by process of any Court 2*** at the instance of a creditor, for, any demand against the pensioner, or in satisfaction of a decree or order of any such Court.\n3[This section applies 4*** also to pensions granted or continued4, after the separation of Burma from India, by the Government of Burma.]"
+    },
+    {
+      "section_number": "12",
+      "section_title": "Assignments, etc., in anticipation of pension, to be void.",
+      "chapter_number": "IV",
+      "chapter_title": "MISCELLANEOUS",
+      "text": "All assignments, agreements,orders, sales, and securities of every kind made by the person entitled to any pension, pay or allowance mentioned in section 11, in respect of any-money not payable at or before the making thereof, on account of any such pension, pay or allowance, or for giving or assigning any future interest therein, are null and void."
+    },
+    {
+      "section_number": "12A",
+      "section_title": "Nomination by pensioner to receive moneys outstanding on account of pension.",
+      "chapter_number": "IV",
+      "chapter_title": "MISCELLANEOUS",
+      "text": "Notwithstanding anything contained in section 12 or in any other law for the time being in force,—\n(a) any person to whom any pension mentioned in section 11 is payable by the Government of India or out of the Consolidated Fund of India (such person being hereinafter referred to as the pensioner) may nominate any other person (hereinafter referred to as the nominee), in such manner and in such form as may be prescribed by the Central Government by rules, to receive after the death of the pensioner, all moneys payable to the pensioner on account of such pension at, before or after the date of such nomination and which remain unpaid immediately before the death of the pensioner; and\n(b) the nominee shall be entitled, on the death of the pensioner, to receive, to the exclusion of all other persons, all such moneys which have so remained unpaid:\nProvided that if the nominee predeceases the pensioner, the nomination shall, so far as it relates to the right conferred upon the said nominee, become void and of no effect:\nProvided further that where provision has been duly made in the nomination, in accordance with the rules made by the Central Government, conferring upon some other person the right to receive all such moneys, which have so remained unpaid, in the event of the nominee predeceasing the pensioner, such right shall, upon the decease as aforesaid of the nominee, pass to such other person.]"
+    },
+    {
+      "section_number": "13",
+      "section_title": "Reward to informers.",
+      "chapter_number": "IV",
+      "chapter_title": "MISCELLANEOUS",
+      "text": "Whoever proves to the satisfaction of the 1[appropriate Government] that any pension is fraudulently or unduly received by the person enjoying the benefit thereof shall be entitled to a reward equivalent to the amount of such pension for the period of six months."
+    },
+    {
+      "section_number": "14",
+      "section_title": "Power of Central Government to make rules.",
+      "chapter_number": "IV",
+      "chapter_title": "MISCELLANEOUS",
+      "text": "2[In each State] the Chief Controlling Revenue Authority may, with the consent of the 2[appropriate Government], from time to time make rules consistent with this Act respecting all or any of the following matters:—\n(1) the place and times at which, and the person to whom, any pension shall be paid;\n(2) inquiries into the identity of claimants;\n(3) records to be kept on the subject of pensions;\n(4) transmission of such records;\n(5) correction of such records;\n(6) delivery of certificates to pensioners;\n(7) registers of such certificates;\n(8) reference to the Civil Court, under section 6, of persons claiming a right of succession to, or participation in, pensions or grants of money or land-revenue payable by Government;\nand generally for the guidance of officers under this Act.\nAll such rules shall be published in the Official Gazette, and shall thereupon have the force of law.\nSTATE AMENDMENT\nKarnataka\nAmendment of section 14.-In section 14, for the words, “Chief Controlling Revenue Authority may with the consent of the appropriate Government”, the words “appropriate Government may” shall be substituted.\n[Vide Karnataka Act 23 of 1979, s. 4]"
+    },
+    {
+      "section_number": "15",
+      "section_title": "Power of Central Government to make rules.",
+      "chapter_number": "IV",
+      "chapter_title": "MISCELLANEOUS",
+      "text": "The Central Government may, by notification in the Official Gazette, make rules to provide for all or any of the following matters, namely: —\n(a) the manner and form in which any nomination may be made under section 12A and the manner and form in which such nomination may be cancelled or varied by another nomination;\n(b) the manner in which provision may be made, for the purposes of the second proviso to section 12A, in any such nomination for conferring on some person other than the nominee the right to receive moneys payable to the nominee if such nominee predeceases the pensioner."
+    },
+    {
+      "section_number": "16",
+      "section_title": "Laying of rules.",
+      "chapter_number": "IV",
+      "chapter_title": "MISCELLANEOUS",
+      "text": "Every rule made by the Central Government under this Act and every rule made under section 14 by a Chief Controlling Revenue Authority with the consent of the Central Government, shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.]"
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1.It has been amended in its application to U. P. by U. P. Act 12 of 1922. Rep. in part in West Bengal by West Bengal Act 7 of1948.The Act has been extended to  the Union territories and brought into force in Dadra and Nagar Haveli by Reg. 6 of 1963, s. 2and the First Schedule (w.e.f. 1-7-1965) and extended to the whole of the Union territory of Lakshadweep by Reg. 8 of 1965, s. 3and the Schedule (w.e.f. 1-10-1967).The Act has been repealed in its application to Bellary District by Mysore Act 14 of 1955.",
+        "1": "2.Subs. by Act 20 of 1982, s. 2, for “It extend”.",
+        "2": "3.Subs. by the A.O.1950, for “all the Provinces of India” which had been subs. by the A.O.1948, for “the whole of British India”.",
+        "3": "4.Subs. by the Adaptation of Laws (No. 2) Order, 1956, for “Part B States”.",
+        "4": "5.The  words  “And  it  shall  come  into  force  on  the  date  of  the  passing  thereof”  rep.  by  Act  10  of  1914,  s.  3  and  the  SecondSchedule.",
+        "5": "6.The  words  “but  not  so  as  to  affect  any  suit  in  respect  of  a  pension  or  grant  of  money  or  land-revenuewhich  may  havebeeninstituted before such date” rep. by Act 12 of 1891, s. 2 and the First Schedule.",
+        "6": "7.Ins. by the A.O. 1937.",
+        "7": "8.Sub. by the A.O. 1950, for “federal”.",
+        "8": "9.Subs. by the A.O. 1950, as amended by C.O. 29, for “British or”."
+      },
+      "Page 3": {
+        "0": "1. Subs. by the A.O. 1937, for “L.G.”.",
+        "1": "2. I.e., “inams of the classes described in clase 1, s. 2, [Mad.] Regulation 4 of 1831, which have been, or shall be, enfranchised bythe Inam Commissioner and converted into freeholds in perpetuity, or into absolute freeholds in perpetuity”.  The classes sodescribed are “hereditary or personal grants of money or of land-revenue, however, denominated, conferred by the authority ofthe Governor in Council [or which, having been made by any Native Govt. have been confirmed or continued by the BritishGovt.—Act  31  of  1836]  in  consideration  of  services  rendered  to  the  State  or  in  lieu  of  resumed  offices  or  privileges,  or  ofzamindaris  or  paleiyams  forfeited  or  held  under  attachment  or  management  by  the  officers  of  Govt.,  or  as  a  yaumia  orcharitable allowance, or as a pension”."
+      },
+      "Page 4": {
+        "0": "1. See also s. 60, clause (g) of the Code of Civil Procedure 1908 (Act 5 of 1908).",
+        "1": "2. The words “in Part A States and Part C States” omitted by the Adaptation of Laws (No. 2) Order, 1956. The words and letters“Part A States and Part C States” were subs. by the A.O. 1950, for “the Provinces” which had been subs. by the A.O. 1948, for“British India”.",
+        "2": "3.Ins. by the A. O. 1937.",
+        "3": "4.I.e., on or after the1st April, 1937.",
+        "4": "5.Ins. by Act 20 of 1982, s. 3."
+      },
+      "Page 5": {
+        "0": "6.Subs. by the A.O. 1937, for “L.G”.",
+        "1": "1.Ins., ibid.",
+        "2": "2.Ins. by Act 20 of 1982, s. 3."
+      }
+    },
+    "schedules": {
+      "[SCHEDULE.][Repealed.].": {
+        "0": "[SCHEDULE.]Rep. by the Repealing Act, 1938 (1 of 1938), s. 2 and the Schedule."
+      }
+    },
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

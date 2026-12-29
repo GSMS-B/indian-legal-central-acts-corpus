@@ -1,0 +1,60 @@
+{
+  "act_id": "1971-69",
+  "act_name": "THE PREVENTION OF INSULTS TO NATIONAL HONOUR ACT, 1971",
+  "year": 1971,
+  "act_number": "69",
+  "enactment_date": "1971-12-23",
+  "act_definition": "An Act to prevent insults to national honour.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1971-69.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and extent.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Prevention of Insults to National Honour Act, 1971.\n(2) It extends to the whole of India."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Insults to Indian National Flag and Constitution of India.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Whoever in any public place or in any other place within public view burns, mutilates, defaces, difiles, disfigures, destroys, tramples upon or 1[otherwise shows disrespect to or brings] into contempt (whether by words, either spoken or written, or by acts) the Indian National Flag or the Constitution of India or any part thereof, shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both.\nExplanation 1.—Comments expressing disapprobation or criticism of the Constitution or of the Indian National Flag or of any measures of the Government with a view to obtain an amendment of the Constitution of India or an alteration of the Indian National Flag by lawful means do not constitute an offence under this section.\nExplanation 2.—The expression “Indian National Flag” includes any picture, painting, drawing or photograph, or other visible representation of the Indian National Flag, or of any part or parts thereof, made of any substance or represented on any substance.\nExplanation 3.—The expression “public place” means any place intended for use by, or accessible to, the public and Includes any public conveyance.\n2[Explanation 4.—The disrespect to the Indian National Flag means and includes—\n(a) a gross affront or indignity offered to the Indian National Flag; or\n(b) dipping the Indian National Flag in salute to any person or thing; or\n(c) flying the Indian National Flag at half-mast except on occasions on which the Indian National Flag is flown at half-mast on public buildings in accordance with the instructions issued by the Government; or\n(d) using the Indian National Flag as a drapery in any form whatsoever except in State funerals or armed forces or other para-military forces funerals; or\n3[(e) using the Indian National Flag,—\n(i) as a portion of costume, uniform or accessory of any description which is worn below the waist of any person; or\n(ii) by embroidering or printing it on cushions, handkerchiefs, napkins, undergarments or any dress material; or]\n(f) putting any kind of inscription upon the Indian National Flag; or\n(g) using the Indian National Flag as a receptacle for receiving, delivering or carrying anything except flower petals before the Indian National Flag is unfurled as part of celebrations on special occasions including the Republic Day or the Independence day; or\n(h) using the Indian National Flag as covering for a statute or a monument or a speaker’s desk or a speaker’s platform; or\n(i) allowing the Indian National Flag to touch the ground or the floor or trail in water intentionally; or\n(j) draping the Indian National Flag over the hood, top and sides or back or on a vehicle, train, boat or an aircraft or any other similar object; or\n(k) using the Indian National Flag as a covering for a building; or\n(l) intentionally displaying the Indian National Flag with the “saffron” down.]"
+    },
+    {
+      "section_number": "3",
+      "section_title": "Prevention of singing of Indian National Anthem, etc.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Whoever Intentionally prevents the singing of the Indian National Anthem or causes disturbance to any assembly engaged in such singing shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both."
+    },
+    {
+      "section_number": "3A",
+      "section_title": "Enhanced penalty on second and subsequent convictions.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Whoever, having already been convicted of an offence under section 2 or section 3, is again convicted of any such offence shall be punishable for the second and for every subsequent offence, with imprisonment for a term which shall not be less than one year.]"
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. Subs. by Act 31 of 2003, s. 2, for “otherwise brings” (w.e.f. 8-5-2003).",
+        "1": "2. The Explanation inserted by s. 2, ibid. (w.e.f. 8-5-2003).",
+        "2": "3. Subs. by Act 51 of 2005, for clause (e) (w.e.f. 20-12-2005)."
+      },
+      "Page 3": {
+        "0": "1. Ins. by Act 31 of 2003, s. 3 (w.e.f. 8-5-2003)."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

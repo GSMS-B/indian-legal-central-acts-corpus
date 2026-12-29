@@ -1,0 +1,58 @@
+{
+  "act_id": "1986-33",
+  "act_name": "THE MERCHANT SHIPPING (AMENDMENT) ACT, 1986",
+  "year": 1986,
+  "act_number": "33",
+  "enactment_date": "1986-08-14",
+  "act_definition": "An Act further to amend the Merchant Shipping Act, 1958.",
+  "status": "repealed",
+  "repealed_by": "The Repealing and Amending Act, 2016 (23 of 2016)",
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1986-33.json",
+  "total_sections": 5,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the Merchant Shipping (Amendment) Act, 1986."
+    },
+    {
+      "section_number": "2",
+      "section_title": "[Repealed.]",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Omission of section 80.]—Rep. by the Repealing and Amending Act, 2001 (30 of 2001), s. 2 and the First Schedule (w.e.f. 3-9-2001)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "[Repealed.]",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 86.]—Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 3-9-2001)."
+    },
+    {
+      "section_number": "4",
+      "section_title": "[Repealed.]",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 87A.]—Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 3-9-2001)."
+    },
+    {
+      "section_number": "5",
+      "section_title": "Saving.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "For the removal of doubts, it is hereby declared that the amendments made in the principal Act by this Act shall not apply to, or in relation to, any certificate of service granted under section 80 or recognised under section 86 of the principal Act before the commencement of this Act and the principal Act shall apply in relation to such certificates as if this Act had not been enacted."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

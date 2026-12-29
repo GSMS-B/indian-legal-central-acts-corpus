@@ -1,0 +1,51 @@
+{
+  "act_id": "1973-50",
+  "act_name": "THE AUTHORITATIVE TEXTS (CENTRAL LAWS) ACT, 1973",
+  "year": 1973,
+  "act_number": "50",
+  "enactment_date": "1973-12-05",
+  "act_definition": "An Act to provide for 1[authoritative texts] of Central laws in certain languages.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1973-50.json",
+  "total_sections": 3,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and commencement.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the 2[Authoritative Texts] (Central Laws) Act, 1973.\n(2) It shall come into force on such date3 as the Central Government may, by notification in the Official Gazette, appoint."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Authoritative texts of Central laws in certain languages.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "4[Authoritative texts] of Central laws in certain languages.—A translation in any language (other than Hindi) specified in the Eighth Schedule to the Constitution, published under the authority of the President in the Official Gazette,—\n(a) of any Central Act or of any Ordinance promulgated by the President, or\n(b) of any order, rule, regulation or bye-law issued under the Constitution or under any Central Act,\nshall be deemed to be the 4[authoritative text] thereof in such language."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Power to make rules.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.\n(2) Every rule made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. Subs. by Act 18 of 1988, s. 2, for “authorised translations” (w.e.f. 31-3-1988).",
+        "1": "2. Subs. by s. 3, ibid., for “Authorised Translations” (w.e.f. 31-3-1988).",
+        "2": "3.  1st  July,  1981,  vide  notification  No.  S.O.  482(E),  dated  15th  June,  1981,  see  Gazette  of  India,  Extraordinary,  Part  II,sec. 3(ii).",
+        "3": "4. Subs. by Act 18 of 1988, s. 4, for “authorised translation” (w.e.f. 31-3-1988)."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

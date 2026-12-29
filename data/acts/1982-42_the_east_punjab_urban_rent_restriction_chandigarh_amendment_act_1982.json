@@ -1,0 +1,51 @@
+{
+  "act_id": "1982-42",
+  "act_name": "THE EAST PUNJAB URBAN RENT RESTRICTION (CHANDIGARH AMENDMENT) ACT, 1982",
+  "year": 1982,
+  "act_number": "42",
+  "enactment_date": "1982-08-21",
+  "act_definition": "An Act further to amend the East Punjab Urban Rent Restriction Act, 1949, as in force in the Union territory of Chandigarh.",
+  "status": "partly_repealed",
+  "repealed_by": "The Repealing and Amending Act, 1988 (19 of 1988)",
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1982-42.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the East Punjab Urban Rent Restriction (Chandigarh Amendment) Act, 1982."
+    },
+    {
+      "section_number": "2",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[East Punjab Act III of 1949.] Rep. by the Repealing and Amending Act, 1988 (19 of 1988), s. 2 and the First Schedule (w.e.f. 31-3-1988)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "[Repealed.].",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Amendment of section 2.] Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 31-3-1988)."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Special provision as to pending cases.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The provisions of the principal Act, as amended by this Act, shall apply to and in relation to every case, under the principal Act, for eviction of a tenant from a building let under a single tenancy for use for the purpose of business or trade and also for the purpose of residence which is pending immediately before the commencement of this Act, and any order made in such case before such commencement by any authority, shall, on an application made in this behalf to such authority, be modified so as to be in conformity with the provisions of the principal Act as amended by this Act.\nExplanation.—For the purposes of this section, a case relating to eviction of a tenant shall be deemed to be pending—\n(a) if no order has been made in such case for the eviction or otherwise of the tenant; or\n(b) if an order has been made in such case for the eviction of the tenant and such order remains to be executed."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

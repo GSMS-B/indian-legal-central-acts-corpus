@@ -1,0 +1,92 @@
+{
+  "act_id": "1974-54",
+  "act_name": "THE EAST PUNJAB URBAN RENT RESTRICTION ACT (EXTENSION TO CHANDIGARH) ACT, 1974",
+  "year": 1974,
+  "act_number": "54",
+  "enactment_date": "1974-12-20",
+  "act_definition": "An Act to extend the East Punjab Urban Rent Restriction Act, 1949, to the Union territory of Chandigarh.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1974-54.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "This Act may be called the East Punjab Urban Rent Restriction Act (Extension to Chandigarh) Act, 1974."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Definition.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In this Act, “the Act” means the East Punjab Urban Rent Restriction Act, 1949 (East Punjab Act III of 1949) as it extended to, and was in force in, certain areas in the pre-reorganisation State of Punjab (being areas which were administered by municipal committees, cantonment boards, town committees or notified area committees or areas notified as urban areas for the purposes of that Act) immediately before the 1st day of November, 1966."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Extension of East Punjab Act III of 1949 to Chandigarh.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Notwithstanding anything contained in any judgment, decree or order of any court, the Act shall, subject to the modifications specified in the Schedule, be in force in, and be deemed to have been in force with effect from the 4th day of November, 1972 in, the Union territory of Chandigarh as if the provisions of the Act as so modified had been included in and formed part of this section and as if this section had been in force at all material times."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Validation and saving.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) Notwithstanding anything contained in any judgment, decree or order of any court, anything done or any action taken (including any notification or direction issued or rents fixed or permission granted or order made) or purported to have been done or taken under the Act shall be deemed to be as valid and effective as if the provisions of this Act had been in force at all material times when such thing was done or such action was taken.\n(2) Nothing in this Act shall render any person guilty of any offence for any contravention of the provisions of the Act which occurred before the commencement of this Act."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {},
+    "schedules": {
+      "THE SCHEDULE": {
+        "0": {
+          "text": "THE SCHEDULE",
+          "contains": {
+            "0": "(See section 3)"
+          }
+        },
+        "1": "MODIFICATIONS IN THE ACT",
+        "2": "1. Throughout the Act, for “State Government”, substitute “Central Government”.",
+        "3": {
+          "text": "2. Section 1, for sub-sections (2) and (3), substitute—",
+          "contains": {
+            "0": "“(2) It extends to all the urban areas in the Union territory of Chandigarh.”."
+          }
+        },
+        "4": {
+          "text": "3. Section 2,—",
+          "contains": {
+            "0": {
+              "text": "(i) after clause (d), insert—",
+              "contains": {
+                "0": "„(dd) “notification” means a notification published in the Official Gazette;‟;"
+              }
+            },
+            "1": {
+              "text": "(ii) for clause (j), substitute—",
+              "contains": {
+                "0": "„(j) “urban area” means the area comprised in Chandigarh as defined in clause (d) of section 2 of the Capital of Punjab (Development and Regulation) Act, 1952 (Punjab Act XXVII of 1952) and includes such other area comprised in the Union territory of Chandigarh as the Central Government may, having regard to the density of the population and the nature and extent of the accommodation available therein and other relevant factors, declare by notification to be urban for the purposes of this Act.‟."
+              }
+            }
+          }
+        },
+        "5": {
+          "text": "4. For section 20, substitute—",
+          "contains": {
+            "0": "“20. Power to make rules.—(1) The Central Government may, by notification, make rules for the purpose of carrying out all or any of the provisions of this Act.",
+            "1": "(2) Every rule made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.”."
+          }
+        }
+      }
+    },
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

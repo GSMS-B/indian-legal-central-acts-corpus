@@ -1,0 +1,55 @@
+{
+  "act_id": "1938-10",
+  "act_name": "THE CUTCHI MEMONS ACT, 1938",
+  "year": 1938,
+  "act_number": "10",
+  "enactment_date": "1938-04-08",
+  "act_definition": "An Act to provide that all Cutchi Memons shall be governed in matters of succession and inheritance by the Muhammadan Law.\nWHEREAS it is expedient that all Cutchi Memons be governed in matters of succession and inheritance by the Muhammadan Law",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "A1938-10.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and commencement.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Cutchi Memons Act, 1938.\n(2) It shall come into force on the 1st day of November, 1938."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Cutchi Memons to be governed in certain matters by Muhammadan Law.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Subject to the provisions of section 3, all Cutchi Memons shall, in matters of succession and inheritance, be governed by the Muhammadan Law."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Savings.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "Nothing in this Act shall affect any right or liability acquired or incurred before its commencement, or any legal proceeding or remedy in respect of any such right or liability; and any such legal proceeding or remedy may be continued or enforced as if this Act had not been passed."
+    },
+    {
+      "section_number": "4",
+      "section_title": "[Repealed.]",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "[Repealed.]—Rep. by the Repealing and Amending Act, 1942 (25 of 1942), s. 2 and the First Schedule (w.e.f. 1-10-1942)."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. The Act has been applied to the Sonthal Parganas district and the Chota Nagpur division subject to certain modifications, byBihar  Government  Notifn.,  No.  1089/A-15/40-J.  R.,  dated  31st  August,  1940.  It  has  also  been  applied  to  all  the  partially-excluded areas of the Province of Orissa by Orissa Government Notifn. No. 2266-111C-14/41-Com., dated 23rd July, 1942."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}

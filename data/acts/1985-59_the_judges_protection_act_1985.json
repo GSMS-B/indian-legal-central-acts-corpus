@@ -1,0 +1,55 @@
+{
+  "act_id": "1985-59",
+  "act_name": "THE JUDGES (PROTECTION) ACT, 1985",
+  "year": 1985,
+  "act_number": "59",
+  "enactment_date": "1985-09-06",
+  "act_definition": "An Act for securing additional protection for Judges and others acting Judicially and for matters connected therewith.",
+  "status": "in_force",
+  "repealed_by": null,
+  "replaced_by": null,
+  "text_source": "Zenodo 5088102",
+  "source_file": "198559.json",
+  "total_sections": 4,
+  "sections": [
+    {
+      "section_number": "1",
+      "section_title": "Short title and extent.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) This Act may be called the Judges (Protection) Act, 1985.\n(2) It extends to the whole of India 1***."
+    },
+    {
+      "section_number": "2",
+      "section_title": "Definition.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "In this Act, “Judge” means not only every person who is officially designated as a Judge, but also every person—\n(a) who is empowered by law to give in any legal proceeding a definitive judgment, or a judgment which, if not appealed against, would be definitive, or a judgment which, if confirmed by some other authority, would be definitive; or\n(b) who is one of a body of persons which body of persons is empowered by law to give such a judgment as is referred to in clause (a)."
+    },
+    {
+      "section_number": "3",
+      "section_title": "Additional protection to Judges.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "(1) Notwithstanding anything contained in any other law for the time being in force and subject to the provisions of sub-section (2), no court shall entertain or continue any civil or criminal proceeding against any person who is or was a Judge for any act, thing or word committed, done or spoken by him when, or in the course of, acting or purporting to act in the discharge of his official or judicial duty or function.\n(2) Nothing in sub-section (1) shall debar or affect in any manner the power of the Central Government or the State Government or the Supreme Court of India or any High Court or any other authority under any law for the time being in force to take such action (whether by way of civil, criminal, or departmental proceedings or otherwise) against any person who is or was a Judge."
+    },
+    {
+      "section_number": "4",
+      "section_title": "Saving.",
+      "chapter_number": "",
+      "chapter_title": "",
+      "text": "The provisions of this Act shall be in addition to, and not in derogation of, the provisions of any other law for the time being in force providing for protection of Judges."
+    }
+  ],
+  "supplementary_material": {
+    "footnotes": {
+      "Page 2": {
+        "0": "1. The words “except the State of Jammu and Kashmir” omitted by Act 34 of 2019, s. 95 and the Fifth Schedule (w.e.f. 31-10-2019)."
+      }
+    },
+    "schedules": {},
+    "annexures": {},
+    "appendices": {},
+    "forms": {}
+  }
+}
