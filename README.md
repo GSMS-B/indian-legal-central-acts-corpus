@@ -256,12 +256,14 @@ This corpus combines two main collections into one uniform format (merging 91 ov
 
 ```bibtex
 @dataset{indian_legal_knowledge_base_2026,
-  author       = {GSMS-B},
-  title        = {Indian Legal Knowledge Base: Complete Structured JSON Corpus of 102 Indian Acts and Codes (111 Structured Files, 12,176 Sections)},
+  author       = {Bugatha, Ganasyam Mani Sankar},
+  title        = {Indian Legal Knowledge Base: Complete Structured JSON Corpus of 150 Indian Acts and Codes (159 Files, 14,083 Sections)},
   year         = {2026},
-  publisher    = {Hugging Face},
-  version      = {3.0.0},
-  url          = {https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json}
+  publisher    = {Zenodo / Hugging Face},
+  version      = {3.2.0},
+  doi          = {10.5281/zenodo.25705182},
+  url          = {https://doi.org/10.5281/zenodo.25677267},
+  note         = {Maintained independently by GSMS-B. Concept DOI (always latest): 10.5281/zenodo.25677267. Hugging Face: https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json}
 }
 
 @dataset{parashar_2021_annotated_central_acts,
@@ -274,13 +276,13 @@ This corpus combines two main collections into one uniform format (merging 91 ov
   url          = {https://doi.org/10.5281/zenodo.5088102}
 }
 
-@dataset{bugatha_2026_indian_legal_central_acts_corpus,
+@dataset{indian_legal_central_acts_corpus_2026,
   author       = {Bugatha, Ganasyam Mani Sankar},
   title        = {Indian Legal: Central Acts Corpus (1838–2026)},
   year         = {2026},
   version      = {v2.3.2},
   license      = {CC-BY-4.0},
-  note         = {Maintained independently by GSMS-B. Built from India Code, Indian Legal Knowledge Base, and Parashar (2021) Zenodo DOI: 10.5281/zenodo.5088102.}
+  note         = {Maintained independently by GSMS-B. Built from India Code, Indian Legal Knowledge Base (v3.2.0), and Parashar (2021) Zenodo DOI: 10.5281/zenodo.5088102.}
 }
 ```
 
