@@ -14,7 +14,10 @@
 ![Version](https://img.shields.io/badge/Version-v2.3.3-16A34A.svg?style=for-the-badge)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-F59E0B.svg?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 
-[![My Zenodo DOI](https://img.shields.io/badge/My%20Zenodo%20DOI-10.5281%2Fzenodo.25677267-0A66C2.svg?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25677267)
+[![PyPI: indian-legal](https://img.shields.io/badge/PyPI-indian--legal-3775A9.svg?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/indian-legal/)
+
+[![Zenodo Concept DOI](https://img.shields.io/badge/DOI%20%28Latest%29-10.5281%2Fzenodo.25781126-0A66C2.svg?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25781126)
+[![Zenodo v2.3.3 DOI](https://img.shields.io/badge/DOI%20%28v2.3.3%29-10.5281%2Fzenodo.25781127-1E3A8A.svg?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25781127)
 [![Source: India Code](https://img.shields.io/badge/Source-India%20Code%20%7C%20Gazette%20of%20India-059669.svg?style=flat-square)](https://www.indiacode.nic.in/)
 [![Derived From: Zenodo 5088102](https://img.shields.io/badge/Derived%20From-Zenodo%205088102%20(CC%20BY%204.0)-0284C7.svg?style=flat-square&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.5088102)
 ![Footnotes](https://img.shields.io/badge/Footnotes-8%2C623%20(726%20Acts)-475569.svg?style=flat-square)
@@ -170,7 +173,24 @@ Covers all 6 directions: `bns_to_ipc` (544), `ipc_to_bns` (569), `bnss_to_crpc` 
 
 ---
 
-## ⚡ Quick Start (Tested Python Code)
+## ⚡ Quick Start (Recommended: `indian-legal` Python Package)
+
+Use the zero-dependency companion package **[`indian-legal`](https://pypi.org/project/indian-legal/)** to query all 917 Acts, 40,679 sections, 47,988 chunks, and 2,629 mappings offline with SQLite FTS5 search, live progress bars, and CSV/JSON/JSONL export:
+
+```bash
+pip install indian-legal
+```
+
+```python
+import indian_legal as il
+
+il.download()  # downloads once (123.54 MB) from Hugging Face with GitHub fallback
+print(il.get_section("BNS", 103)["citation"])
+print(il.search("apprehending arrest", act="BNSS", top_k=5)[0]["section_title"])
+print(il.compare_sections("ipc_to_bns", 302)[0]["mapping_statement"])
+```
+
+### Or Use Raw Files Directly (Tested Python Code)
 
 ```python
 import json
@@ -231,7 +251,9 @@ This corpus combines two main collections into one uniform format (merging 91 ov
 
 | Resource | Links |
 |---|---|
-| **Indian Legal Knowledge Base (150-Act JSON Corpus)** | [Hugging Face](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json) · [Kaggle](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-json) · [GitHub](https://github.com/GSMS-B/indian-legal-knowledge-base-json) · [Internet Archive](https://archive.org/details/indian-legal-knowledge-base-json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25677267) |
+| **Companion Python Package & CLI (`indian-legal`)** | [PyPI](https://pypi.org/project/indian-legal/) · [GitHub](https://github.com/GSMS-B/indian-legal) · [API Docs](https://github.com/GSMS-B/indian-legal/blob/main/docs/API_REFERENCE.md) |
+| **This Dataset on Zenodo (917-Act Corpus)** | [Latest (Concept DOI: `10.5281/zenodo.25781126`)](https://doi.org/10.5281/zenodo.25781126) · [v2.3.3 (`10.5281/zenodo.25781127`)](https://doi.org/10.5281/zenodo.25781127) |
+| **Indian Legal Knowledge Base (150-Act JSON Corpus)** | [Hugging Face](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json) · [Kaggle](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-json) · [GitHub](https://github.com/GSMS-B/indian-legal-knowledge-base-json) · [Internet Archive](https://archive.org/details/indian-legal-knowledge-base-json) · [Zenodo Latest (`25677267`)](https://doi.org/10.5281/zenodo.25677267) · [v3.2.1 (`25780007`)](https://doi.org/10.5281/zenodo.25780007) |
 | **Indian Legal Knowledge Base (Source PDFs)** | [Hugging Face](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf) · [Kaggle](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-pdf) · [GitHub](https://github.com/GSMS-B/indian-legal-knowledge-base-pdf) |
 | **Live Indian Legal MCP Server** | [Hugging Face Space](https://huggingface.co/spaces/GSMS-B/indian-legal-mcp) |
 | **Upstream Zenodo Dataset (Sakshi Parashar, 2021)** | [Zenodo 5088102](https://doi.org/10.5281/zenodo.5088102) · [Concept DOI 5088101](https://doi.org/10.5281/zenodo.5088101) |
@@ -253,18 +275,26 @@ This corpus combines two main collections into one uniform format (merging 91 ov
 
 - **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) — free to use, share, and build on with credit.
 - **Underlying laws:** Public records of the Government of India (India Code / Gazette of India / Legislative Department).
+- **This Dataset (917-Act Central Acts Corpus) Zenodo DOIs:**
+  - **All Versions (Concept DOI — always latest):** `https://doi.org/10.5281/zenodo.25781126`
+  - **Version `v2.3.3` DOI:** `https://doi.org/10.5281/zenodo.25781127`
+- **Indian Legal Knowledge Base (150-Act JSON Corpus) Zenodo DOIs:**
+  - **All Versions (Concept DOI — always latest):** `https://doi.org/10.5281/zenodo.25677267`
+  - **Latest `v3.2.1` (Dec 30, 2026 — resolved Git LFS files):** `https://doi.org/10.5281/zenodo.25780007`
+  - **Previous `v3.2.0` (Dec 28, 2026):** `https://doi.org/10.5281/zenodo.25705182`
+  - **Previous `v3.1.0` (Dec 27, 2026):** `https://doi.org/10.5281/zenodo.25677268`
 - **Please credit both upstream sources when citing this work:**
 
 ```bibtex
 @dataset{indian_legal_knowledge_base_2026,
   author       = {Bugatha, Ganasyam Mani Sankar},
-  title        = {Indian Legal Knowledge Base: Complete Structured JSON Corpus of 150 Indian Acts and Codes (159 Files, 14,083 Sections)},
+  title        = {Indian Legal Knowledge Base: Structured JSON Corpus of Indian Acts and Codes},
   year         = {2026},
   publisher    = {Zenodo / Hugging Face},
-  version      = {3.2.0},
-  doi          = {10.5281/zenodo.25705182},
+  version      = {v3.2.1},
+  doi          = {10.5281/zenodo.25780007},
   url          = {https://doi.org/10.5281/zenodo.25677267},
-  note         = {Maintained independently by GSMS-B. Concept DOI (always latest): 10.5281/zenodo.25677267. Hugging Face: https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json}
+  note         = {Maintained independently by GSMS-B. Concept DOI (always latest): 10.5281/zenodo.25677267. Previous versions: v3.2.0 (10.5281/zenodo.25705182), v3.1.0 (10.5281/zenodo.25677268). Hugging Face: https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json}
 }
 
 @dataset{parashar_2021_annotated_central_acts,
@@ -281,9 +311,12 @@ This corpus combines two main collections into one uniform format (merging 91 ov
   author       = {Bugatha, Ganasyam Mani Sankar},
   title        = {Indian Legal: Central Acts Corpus (1838–2026)},
   year         = {2026},
+  publisher    = {Zenodo},
   version      = {v2.3.3},
   license      = {CC-BY-4.0},
-  note         = {Maintained independently by GSMS-B. Built from India Code, Indian Legal Knowledge Base (v3.2.0), and Parashar (2021) Zenodo DOI: 10.5281/zenodo.5088102.}
+  doi          = {10.5281/zenodo.25781127},
+  url          = {https://doi.org/10.5281/zenodo.25781126},
+  note         = {Maintained independently by GSMS-B. Concept DOI (always latest): 10.5281/zenodo.25781126. Built from India Code, Indian Legal Knowledge Base (v3.2.1, DOI: 10.5281/zenodo.25780007), and Parashar (2021) Zenodo DOI: 10.5281/zenodo.5088102. Companion Python package: https://pypi.org/project/indian-legal/}
 }
 ```
 

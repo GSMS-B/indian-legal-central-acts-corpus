@@ -47,6 +47,32 @@
       "resource_type": "dataset"
     },
     {
+      "identifier": "10.5281/zenodo.25677267",
+      "relation": "isDerivedFrom",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/GSMS-B/indian-legal-central-acts-corpus",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/GSMS-B/indian-legal-central-acts-corpus",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/gsmsb06/indian-legal-central-acts-corpus",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://pypi.org/project/indian-legal/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
       "identifier": "https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json",
       "relation": "isSupplementedBy",
       "scheme": "url"
